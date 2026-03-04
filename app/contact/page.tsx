@@ -15,58 +15,80 @@ export default function ContactPage() {
       <PageBanner
         eyebrow="Contact"
         title="Start your next project."
-        subtitle="Share scope, timeline, and goals. This form opens a pre-filled email draft, so no backend is required."
+        subtitle="Share your scope, timeline, and vision. The form routes directly to Emily's inbox — expect a response within two business days."
         image="https://picsum.photos/seed/contact-banner-emily/2200/1200"
+        sceneNumber="001"
       />
 
-      <section className="mx-auto grid w-full max-w-7xl gap-8 px-4 py-16 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:px-8">
-        <Reveal>
-          <div className="space-y-6 rounded-[1.75rem] border border-black/10 bg-white p-6 sm:p-8">
-            <div>
-              <p className="text-xs tracking-[0.04em] text-ember">Direct Contact</p>
-              <h2 className="mt-3 font-serif text-5xl leading-[0.95] text-coal">Book Emily</h2>
-            </div>
-            <div className="space-y-3 text-sm text-coal/75">
-              <p>
-                Email:
-                {" "}
-                <a className="text-ember hover:text-coal" href="mailto:hello@emilymurotake.com">
-                  hello@emilymurotake.com
-                </a>
-              </p>
-              <p>
-                Instagram:
-                {" "}
-                <a
-                  className="text-ember hover:text-coal"
-                  href="https://www.instagram.com"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  @placeholder
-                </a>
-              </p>
-              <p>
-                Location:
-                {" "}
-                San Francisco Bay Area / Remote
-              </p>
-              <p>
-                Typical response window:
-                {" "}
-                1-2 business days
-              </p>
-            </div>
-            <div className="rounded-2xl border border-black/10 bg-mist/60 p-4 text-sm leading-relaxed text-coal/74">
-              Best inquiries include project type, production dates, core deliverables, and budget
-              range. The clearer the brief, the faster scoping can start.
-            </div>
-          </div>
-        </Reveal>
+      <section className="py-20 sm:py-24">
+        <div className="mx-auto grid w-full max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12 lg:px-8">
 
-        <Reveal delay={130}>
-          <IntakeForm />
-        </Reveal>
+          {/* Left: Direct contact */}
+          <Reveal>
+            <div className="film-card film-corners relative flex flex-col gap-6 p-6 sm:p-8 h-full">
+              <div className="h-px bg-gradient-to-r from-transparent via-film/55 to-transparent absolute top-0 left-0 right-0" />
+
+              {/* Header */}
+              <div>
+                <div className="flex items-center gap-3 mb-5">
+                  <span className="sprocket" />
+                  <span className="sprocket" />
+                  <span className="scene-label">Direct Contact</span>
+                </div>
+                <div className="h-px w-12 bg-film/50 mb-4" />
+                <h2 className="font-serif text-[clamp(2rem,4vw,3rem)] leading-[0.95] text-chalk">
+                  Book Emily
+                </h2>
+              </div>
+
+              {/* Contact lines */}
+              <div className="space-y-4">
+                {[
+                  { label: "Email", value: "hello@emilymurotake.com", href: "mailto:hello@emilymurotake.com" },
+                  { label: "Instagram", value: "@emilymurotake", href: "https://www.instagram.com" },
+                  { label: "Location", value: "SF Bay Area / Remote", href: null },
+                  { label: "Response", value: "1–2 business days", href: null },
+                ].map((row) => (
+                  <div key={row.label} className="flex items-baseline gap-3">
+                    <span className="film-meta text-fog/40 flex-shrink-0">{row.label}</span>
+                    <div
+                      className="flex-1 mb-[0.18em]"
+                      style={{ borderBottom: "1px dotted rgba(196, 145, 42, 0.12)", minWidth: "1rem" }}
+                    />
+                    {row.href ? (
+                      <a
+                        href={row.href}
+                        target={row.href.startsWith("http") ? "_blank" : undefined}
+                        rel={row.href.startsWith("http") ? "noreferrer" : undefined}
+                        className="font-mono text-[0.62rem] tracking-[0.1em] text-silver/60 hover:text-film transition-colors flex-shrink-0"
+                      >
+                        {row.value}
+                      </a>
+                    ) : (
+                      <span className="font-mono text-[0.62rem] tracking-[0.1em] text-silver/55 flex-shrink-0">
+                        {row.value}
+                      </span>
+                    )}
+                  </div>
+                ))}
+              </div>
+
+              {/* Note */}
+              <div className="mt-auto border border-film/10 bg-void/50 p-4">
+                <p className="film-meta text-fog/40 mb-2">Best Inquiries Include</p>
+                <p className="text-sm leading-relaxed text-silver/50">
+                  Project type, production dates, core deliverables, and budget
+                  range. The clearer the brief, the faster scoping can start.
+                </p>
+              </div>
+            </div>
+          </Reveal>
+
+          {/* Right: form */}
+          <Reveal delay={130}>
+            <IntakeForm />
+          </Reveal>
+        </div>
       </section>
     </main>
   );

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
-import { SectionHeading } from "@/components/section-heading";
 import {
   cinematicStats,
   featuredFilmContributions,
@@ -13,7 +12,7 @@ import {
 export const metadata: Metadata = {
   title: "Home",
   description:
-    "Grand-scale producer portfolio homepage featuring a full-screen hero reel and selected film and TV projects.",
+    "Emily Murotake — Film and TV producer portfolio. Story-first production built for pressure.",
 };
 
 const personSchema = {
@@ -29,9 +28,12 @@ const personSchema = {
 export default function Home() {
   return (
     <main>
-      <section className="relative isolate min-h-screen overflow-hidden border-b border-black/10">
+
+      {/* ── HERO ─────────────────────────────────────────── */}
+      <section className="relative isolate overflow-hidden" style={{ minHeight: "100svh" }}>
+        {/* Video background */}
         <video
-          className="absolute inset-0 -z-20 h-full w-full object-cover opacity-32 animate-slowZoom"
+          className="absolute inset-0 -z-20 h-full w-full object-cover opacity-50 animate-slowZoom neo-media-high"
           autoPlay
           muted
           loop
@@ -39,135 +41,233 @@ export default function Home() {
           preload="metadata"
           poster="https://picsum.photos/seed/emily-cinematic-hero/1920/1080"
         >
-          <source src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
+          <source
+            src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+            type="video/mp4"
+          />
         </video>
-        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-white/35 via-porcelain/58 to-porcelain/88" />
-        <div className="mx-auto flex min-h-screen w-full max-w-7xl items-end px-4 pb-14 pt-28 sm:px-6 lg:px-8 lg:pb-20">
-          <div className="max-w-4xl rounded-[2rem] border border-black/10 bg-white/80 p-6 backdrop-blur-sm sm:p-8 lg:p-10">
-            <p
-              className="inline-block text-xs font-semibold tracking-[0.04em] text-ember opacity-0 animate-rise"
-              style={{ animationDelay: "100ms" }}
+
+        {/* Layered gradients */}
+        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-void/50 via-void/72 to-void" />
+        <div
+          className="absolute inset-0 -z-10"
+          style={{
+            background:
+              "radial-gradient(ellipse at center, transparent 28%, rgba(7,6,10,0.92) 100%)",
+          }}
+        />
+
+        {/* Letterbox bars */}
+        <div className="absolute inset-x-0 top-0 h-14 bg-void z-20 pointer-events-none" />
+        <div className="absolute inset-x-0 bottom-0 h-[7vh] bg-void z-20 pointer-events-none" />
+
+        {/* Center content */}
+        <div
+          className="relative z-10 flex flex-col items-center justify-center text-center px-4"
+          style={{ minHeight: "100svh", paddingTop: "14vh", paddingBottom: "10vh" }}
+        >
+          {/* Scene strip */}
+          <div
+            className="flex items-center gap-3 mb-10 opacity-0 animate-rise"
+            style={{ animationDelay: "80ms" }}
+          >
+            <span className="sprocket" />
+            <span className="sprocket" />
+            <span className="sprocket" />
+            <div className="h-px w-8 bg-film/30" />
+            <span className="scene-label">Scene 001 — Take 01 — Reel A</span>
+            <div className="h-px w-8 bg-film/30" />
+            <span className="sprocket" />
+            <span className="sprocket" />
+            <span className="sprocket" />
+          </div>
+
+          {/* Eyebrow */}
+          <p
+            className="scene-label mb-5 text-fog/60 opacity-0 animate-rise"
+            style={{ animationDelay: "160ms" }}
+          >
+            Film &middot; TV &middot; Digital Producer
+          </p>
+
+          {/* Main title */}
+          <h1
+            className="opacity-0 animate-rise"
+            style={{ animationDelay: "260ms" }}
+          >
+            <span className="block font-serif leading-none tracking-[0.22em] text-chalk/65"
+              style={{ fontSize: "clamp(1.8rem, 5vw, 4.5rem)" }}>
+              EMILY
+            </span>
+            <span
+              className="block font-serif leading-[0.82] text-chalk"
+              style={{ fontSize: "clamp(4rem, 13vw, 11.5rem)", letterSpacing: "-0.01em" }}
             >
-              Film and TV Producer
-            </p>
-            <h1
-              className="mt-5 font-serif text-5xl leading-[1.02] text-coal opacity-0 animate-rise sm:text-6xl lg:text-7xl"
-              style={{ animationDelay: "220ms" }}
+              MUROTAKE
+            </span>
+          </h1>
+
+          {/* Decorative rule */}
+          <div
+            className="my-8 flex items-center gap-3 w-full max-w-xs opacity-0 animate-rise"
+            style={{ animationDelay: "360ms" }}
+          >
+            <span className="sprocket" />
+            <div className="flex-1 h-px bg-film/35" />
+            <span className="film-meta text-fog/50">EST. 2022</span>
+            <div className="flex-1 h-px bg-film/35" />
+            <span className="sprocket" />
+          </div>
+
+          {/* Tagline */}
+          <p
+            className="max-w-md text-base text-silver/55 leading-relaxed sm:text-lg opacity-0 animate-rise"
+            style={{ animationDelay: "440ms" }}
+          >
+            Story-first production, built for pressure.
+          </p>
+
+          {/* CTAs */}
+          <div
+            className="mt-10 flex flex-wrap items-center justify-center gap-4 opacity-0 animate-rise"
+            style={{ animationDelay: "540ms" }}
+          >
+            <Link
+              href="/work"
+              className="border border-film/60 bg-film/10 px-8 py-3 font-mono text-[0.62rem] tracking-[0.22em] uppercase text-film hover:bg-film hover:text-void transition-all duration-200"
             >
-              Grit, story, and execution
-              <br />
-              in every frame.
-            </h1>
-            <p
-              className="mt-5 max-w-2xl text-base leading-relaxed text-coal/78 opacity-0 animate-rise sm:text-lg"
-              style={{ animationDelay: "340ms" }}
+              Explore Work
+            </Link>
+            <Link
+              href="/contact"
+              className="border border-silver/15 px-8 py-3 font-mono text-[0.62rem] tracking-[0.22em] uppercase text-silver/60 hover:border-silver/40 hover:text-silver transition-all duration-200"
             >
-              Emily Murotake leads production across narrative projects, pilot development, and
-              digital campaigns with a cinematic standard and calm set-day leadership.
-            </p>
-            <div
-              className="mt-7 flex flex-wrap gap-3 opacity-0 animate-rise"
-              style={{ animationDelay: "460ms" }}
-            >
-              <Link
-                href="/work"
-                className="rounded-full bg-ember px-6 py-3 text-sm font-semibold text-white transition hover:bg-copper"
-              >
-                Explore Work
-              </Link>
-              <Link
-                href="/contact"
-                className="rounded-full border border-coal/25 px-6 py-3 text-sm font-semibold text-coal transition hover:bg-coal hover:text-porcelain"
-              >
-                Start a Project
-              </Link>
-            </div>
+              Start a Project
+            </Link>
+          </div>
+
+          {/* Bottom technical strip */}
+          <div
+            className="absolute bottom-[8vh] left-4 right-4 flex items-center justify-center gap-4 opacity-0 animate-rise"
+            style={{ animationDelay: "640ms" }}
+          >
+            <span className="film-meta text-fog/30">Roll Sound</span>
+            <span className="h-[3px] w-[3px] rounded-full bg-film/40" />
+            <span className="film-meta text-fog/30">Speed</span>
+            <span className="h-[3px] w-[3px] rounded-full bg-film/40" />
+            <span className="film-meta text-fog/30">Action</span>
+            <div className="h-px w-12 bg-film/15 hidden sm:block" />
+            <span className="film-meta text-fog/20 hidden sm:block">24FPS · 2.39:1</span>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="grid auto-rows-fr gap-4 sm:grid-cols-2 xl:grid-cols-4">
-          {cinematicStats.map((item, index) => (
-            <Reveal key={item.label} delay={70 * (index + 1)}>
-              <article className="cinematic-border h-full rounded-2xl p-5">
-                <p className="text-xs tracking-[0.04em] text-fog">{item.label}</p>
-                <p className="mt-3 font-serif text-4xl text-coal">{item.value}</p>
-              </article>
-            </Reveal>
-          ))}
-        </div>
-      </section>
+      {/* ── STATS ─────────────────────────────────────────── */}
+      <section className="py-20 sm:py-24 border-y border-film/10 bg-char/30">
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
 
-      <section className="mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-        <Reveal>
-          <SectionHeading
-            eyebrow="Selected Film Work"
-            title="Recent contributions with measurable creative impact."
-            subtitle="A curated set of narrative and documentary projects from the current portfolio, reframed in a stronger cinematic presentation."
-            light
-          />
-        </Reveal>
-        <div className="mt-10 grid auto-rows-fr gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {featuredFilmContributions.map((project, index) => (
-            <Reveal key={project.title} delay={90 * (index + 1)}>
-              <article className="group flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-black/10 bg-white">
-                <div className="relative overflow-hidden">
-                  <Image
-                    src={project.image}
-                    alt={`${project.title} placeholder poster`}
-                    width={900}
-                    height={1200}
-                    className="h-80 w-full object-cover transition duration-500 group-hover:scale-105"
+          {/* Header */}
+          <div className="flex items-center gap-4 mb-12">
+            <span className="sprocket" />
+            <span className="sprocket" />
+            <span className="scene-label">Production Record</span>
+            <div className="flex-1 h-px bg-film/12" />
+          </div>
+
+          {/* Dot-leader stats */}
+          <div className="space-y-8">
+            {cinematicStats.map((item, index) => (
+              <Reveal key={item.label} delay={80 * (index + 1)}>
+                <div className="flex items-baseline gap-3">
+                  <p className="film-meta text-fog/50 flex-shrink-0 min-w-0 w-auto">
+                    {item.label}
+                  </p>
+                  <div
+                    className="flex-1 mb-[0.2em]"
+                    style={{
+                      borderBottom: "1px dotted rgba(196, 145, 42, 0.14)",
+                      minWidth: "2rem",
+                    }}
                   />
-                </div>
-                <div className="flex flex-1 flex-col space-y-3 p-6">
-                  <p className="text-xs tracking-[0.04em] text-ember">{project.role}</p>
-                  <h3 className="font-serif text-3xl leading-[0.95] text-coal">{project.title}</h3>
-                  <p className="text-sm leading-relaxed text-coal/75">{project.description}</p>
-                  <p className="mt-auto border-l border-copper/40 pl-3 text-sm leading-relaxed text-fog">
-                    {project.impact}
+                  <p
+                    className="font-serif text-chalk leading-none flex-shrink-0 tabular-nums"
+                    style={{ fontSize: "clamp(2.8rem, 6vw, 5.5rem)" }}
+                  >
+                    {item.value}
                   </p>
                 </div>
-              </article>
-            </Reveal>
-          ))}
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 
-      <section className="border-y border-black/10 bg-mist/70 py-20">
-        <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1fr_1fr] lg:items-start lg:px-8">
+      {/* ── FILM CONTRIBUTIONS ────────────────────────────── */}
+      <section className="py-20 sm:py-24">
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <SectionHeading
-              eyebrow="Pilot Series"
-              title="Drop Dead moved from concept to controlled execution."
-              subtitle="Trailer and pilot development with structured scheduling, production oversight, and creative continuity."
-              light
-            />
+            <div className="max-w-4xl mb-12">
+              <div className="flex items-center gap-3 mb-4">
+                <span className="sprocket" />
+                <span className="sprocket" />
+                <span className="scene-label">Scene 002 —&nbsp;</span>
+                <span className="scene-label text-fog/55">Film Contributions</span>
+                <div className="h-px w-16 bg-film/12" />
+              </div>
+              <div className="h-px w-12 bg-film/50 mb-5" />
+              <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-5">
+                Recent contributions<br />with real creative impact.
+              </h2>
+              <p className="text-base text-silver/55 leading-relaxed max-w-2xl sm:text-lg">
+                A curated set of narrative and documentary projects — reframed with role clarity and production impact.
+              </p>
+            </div>
           </Reveal>
-          <div className="space-y-5">
-            {pilotSeries.map((item, index) => (
-              <Reveal key={item.title} delay={100 * (index + 1)}>
-                <article className="flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-black/10 bg-white">
-                  <Image
-                    src={item.image}
-                    alt={`${item.title} placeholder still`}
-                    width={1200}
-                    height={700}
-                    className="h-52 w-full object-cover"
-                  />
-                  <div className="flex flex-1 flex-col space-y-3 p-6">
-                    <p className="text-xs tracking-[0.04em] text-ember">{item.phase}</p>
-                    <h3 className="font-serif text-3xl leading-[0.95] text-coal">{item.title}</h3>
-                    <p className="text-sm leading-relaxed text-coal/75">{item.description}</p>
-                    <a
-                      href={item.link}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="mt-auto inline-flex rounded-full border border-copper/60 px-4 py-2 text-xs font-semibold tracking-[0.06em] text-ember transition hover:bg-ember hover:text-white"
-                    >
-                      Watch Placeholder
-                    </a>
+
+          <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            {featuredFilmContributions.map((project, index) => (
+              <Reveal key={project.title} delay={90 * (index + 1)}>
+                <article className="group relative film-card film-corners flex flex-col overflow-hidden">
+                  {/* Amber top line */}
+                  <div className="h-px bg-gradient-to-r from-transparent via-film/65 to-transparent" />
+
+                  {/* Scene + print labels */}
+                  <div className="flex items-center justify-between px-4 pt-3 pb-1">
+                    <span className="scene-label">
+                      Scene {String(index + 1).padStart(3, "0")}
+                    </span>
+                    <span className="film-stamp">
+                      Print {String(index + 1).padStart(3, "0")}
+                    </span>
+                  </div>
+
+                  {/* Image */}
+                  <div className="relative overflow-hidden mx-3">
+                    <Image
+                      src={project.image}
+                      alt={`${project.title} production still`}
+                      width={900}
+                      height={1200}
+                      className="card-img-reveal h-72 w-full object-cover"
+                    />
+                    {/* Director's Cut badge on hover */}
+                    <div className="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                      <span className="film-stamp bg-void/80">Director&apos;s Cut</span>
+                    </div>
+                  </div>
+
+                  {/* Content */}
+                  <div className="flex flex-1 flex-col gap-3 p-5">
+                    <p className="scene-label text-fog/55">{project.role}</p>
+                    <h3 className="font-serif text-[2rem] leading-[0.94] text-chalk">
+                      {project.title}
+                    </h3>
+                    <p className="text-sm leading-relaxed text-silver/55 flex-1">
+                      {project.description}
+                    </p>
+                    <div className="border-l-2 border-film/45 pl-3 text-sm leading-relaxed text-fog/70 mt-1">
+                      {project.impact}
+                    </div>
                   </div>
                 </article>
               </Reveal>
@@ -176,54 +276,148 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-        <Reveal>
-          <SectionHeading
-            eyebrow="Video Projects"
-            title="Broadcast-ready edits, events, and social-ready storytelling."
-            subtitle="From recruitment films to live events, each project is produced for clarity, pace, and emotional retention."
-            light
-          />
-        </Reveal>
-        <div className="mt-10 grid auto-rows-fr gap-5 sm:grid-cols-2 xl:grid-cols-3">
-          {videoProjects.slice(0, 3).map((video, index) => (
-            <Reveal key={video.title} delay={90 * (index + 1)}>
-              <article className="group flex h-full flex-col overflow-hidden rounded-[1.75rem] border border-black/10 bg-white">
-                <div className="relative">
-                  <Image
-                    src={video.thumb}
-                    alt={`${video.title} placeholder thumbnail`}
-                    width={1200}
-                    height={675}
-                    className="aspect-video w-full object-cover"
-                  />
-                  <div className="absolute inset-0 grid place-items-center bg-black/10 transition group-hover:bg-black/5">
-                    <span className="grid h-12 w-12 place-items-center rounded-full border border-copper/50 bg-porcelain/95 text-xs tracking-[0.06em] text-ember">
-                      Play
-                    </span>
-                  </div>
+      {/* ── PILOT SERIES ──────────────────────────────────── */}
+      <section className="py-20 sm:py-24 border-y border-film/10 bg-mist/40">
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 lg:items-start">
+
+            {/* Left: heading */}
+            <Reveal>
+              <div>
+                <div className="flex items-center gap-3 mb-4">
+                  <span className="sprocket" />
+                  <span className="sprocket" />
+                  <span className="scene-label">Scene 003 —&nbsp;</span>
+                  <span className="scene-label text-fog/55">Pilot Series</span>
                 </div>
-                <div className="flex flex-1 flex-col space-y-2 p-5">
-                  <h3 className="font-serif text-2xl text-coal">{video.title}</h3>
-                  <p className="text-sm leading-relaxed text-coal/74">{video.description}</p>
+                <div className="h-px w-12 bg-film/50 mb-5" />
+                <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-5">
+                  Drop Dead moved from concept to execution.
+                </h2>
+                <p className="text-base text-silver/55 leading-relaxed sm:text-lg">
+                  Trailer and pilot development with structured scheduling, production oversight, and creative continuity.
+                </p>
+
+                {/* Series data */}
+                <div className="mt-8 space-y-3 border-t border-film/10 pt-6">
+                  {[
+                    { label: "Format", value: "Drama / Dark Comedy" },
+                    { label: "Phase", value: "Development + Production" },
+                    { label: "Role", value: "Producer" },
+                  ].map((row) => (
+                    <div key={row.label} className="flex items-baseline gap-3">
+                      <span className="film-meta text-fog/45 flex-shrink-0">{row.label}</span>
+                      <div className="flex-1 h-px border-b border-dotted border-film/12" style={{ marginBottom: "0.15em" }} />
+                      <span className="font-mono text-[0.62rem] tracking-[0.1em] text-silver/60 flex-shrink-0">
+                        {row.value}
+                      </span>
+                    </div>
+                  ))}
                 </div>
-              </article>
+              </div>
             </Reveal>
-          ))}
-        </div>
-        <Reveal delay={260}>
-          <div className="mt-10">
-            <Link
-              href="/work"
-              className="rounded-full border border-coal/25 px-6 py-3 text-sm font-semibold text-coal transition hover:bg-coal hover:text-porcelain"
-            >
-              View Full Work Archive
-            </Link>
+
+            {/* Right: cards */}
+            <div className="space-y-5">
+              {pilotSeries.map((item, index) => (
+                <Reveal key={item.title} delay={120 * (index + 1)}>
+                  <article className="group film-card overflow-hidden">
+                    <div className="h-px bg-gradient-to-r from-transparent via-film/65 to-transparent" />
+                    <div className="relative overflow-hidden">
+                      <Image
+                        src={item.image}
+                        alt={`${item.title} production still`}
+                        width={1200}
+                        height={700}
+                        className="card-img-reveal h-52 w-full object-cover"
+                      />
+                    </div>
+                    <div className="p-5 space-y-2">
+                      <p className="scene-label text-fog/55">{item.phase}</p>
+                      <h3 className="font-serif text-3xl text-chalk leading-tight">{item.title}</h3>
+                      <p className="text-sm leading-relaxed text-silver/55">{item.description}</p>
+                      <a
+                        href={item.link}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-block mt-2 border border-film/35 px-4 py-2 font-mono text-[0.58rem] tracking-[0.18em] uppercase text-film/80 hover:bg-film hover:text-void transition-all duration-200"
+                      >
+                        {item.title.toLowerCase().includes("trailer") ? "Watch Trailer ↗" : "Watch Pilot Episode ↗"}
+                      </a>
+                    </div>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
           </div>
-        </Reveal>
+        </div>
       </section>
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }} />
+      {/* ── VIDEO PROJECTS ────────────────────────────────── */}
+      <section className="py-20 sm:py-24">
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="max-w-4xl mb-12">
+              <div className="flex items-center gap-3 mb-4">
+                <span className="sprocket" />
+                <span className="sprocket" />
+                <span className="scene-label">Scene 004 —&nbsp;</span>
+                <span className="scene-label text-fog/55">Video Projects</span>
+                <div className="h-px w-16 bg-film/12" />
+              </div>
+              <div className="h-px w-12 bg-film/50 mb-5" />
+              <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-5">
+                Broadcast-ready edits,<br />events, and social storytelling.
+              </h2>
+            </div>
+          </Reveal>
+
+          <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+            {videoProjects.slice(0, 3).map((video, index) => (
+              <Reveal key={video.title} delay={90 * (index + 1)}>
+                <article className="group film-card overflow-hidden flex flex-col">
+                  <div className="h-px bg-gradient-to-r from-transparent via-film/65 to-transparent" />
+                  <div className="relative overflow-hidden">
+                    <Image
+                      src={video.thumb}
+                      alt={`${video.title} thumbnail`}
+                      width={1200}
+                      height={675}
+                      className="card-img-reveal aspect-video w-full object-cover"
+                    />
+                    {/* Play button overlay */}
+                    <div className="absolute inset-0 grid place-items-center bg-void/20 transition group-hover:bg-void/5">
+                      <div className="h-11 w-11 border border-film/50 grid place-items-center bg-void/70 group-hover:border-film group-hover:bg-film/20 transition-all duration-300">
+                        <span className="film-meta text-film">▶</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="flex flex-1 flex-col gap-2 p-4">
+                    <h3 className="font-serif text-xl text-chalk leading-tight">{video.title}</h3>
+                    <p className="text-sm leading-relaxed text-silver/50 flex-1">{video.description}</p>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal delay={260}>
+            <div className="mt-10">
+              <Link
+                href="/work"
+                className="border border-film/25 px-8 py-3 font-mono text-[0.62rem] tracking-[0.2em] uppercase text-fog/60 hover:border-film/55 hover:text-film transition-all duration-200 inline-block"
+              >
+                View Full Work Archive →
+              </Link>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+      />
     </main>
   );
 }

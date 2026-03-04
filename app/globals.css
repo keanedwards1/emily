@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 html {
@@ -12,33 +12,218 @@ html {
 
 body {
   font-family: var(--font-body), sans-serif;
-  background:
-    radial-gradient(circle at 50% -30%, rgba(0, 119, 237, 0.08), transparent 42%),
-    linear-gradient(180deg, #f5f5f7 0%, #f7f8fa 100%);
-  color: #1d1d1f;
+  background-color: #07060a;
+  color: #cec6b4;
+  overflow-x: hidden;
 }
 
-h1,
-h2,
-h3,
-h4 {
+/* ====== Film Grain ====== */
+@keyframes grain {
+  0%, 100% { transform: translate(0, 0); }
+  10% { transform: translate(-5%, -10%); }
+  20% { transform: translate(-15%, 5%); }
+  30% { transform: translate(7%, -25%); }
+  40% { transform: translate(-5%, 25%); }
+  50% { transform: translate(-15%, 10%); }
+  60% { transform: translate(15%, 0%); }
+  70% { transform: translate(0%, 15%); }
+  80% { transform: translate(3%, 35%); }
+  90% { transform: translate(-10%, 10%); }
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: -150%;
+  width: 400%;
+  height: 400%;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.052;
+  animation: grain 0.5s steps(1) infinite;
+  pointer-events: none;
+  z-index: 9998;
+  mix-blend-mode: overlay;
+}
+
+/* ====== Scanlines ====== */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.028) 0px,
+    rgba(0, 0, 0, 0.028) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  z-index: 9997;
+}
+
+/* ====== Typography ====== */
+h1, h2, h3, h4 {
   font-family: var(--font-heading), serif;
 }
 
-.reveal {
-  opacity: 0;
-  transform: translateY(16px);
-  transition-property: opacity, transform;
-  transition-duration: 700ms;
-  transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+/* ====== Film Design System ====== */
+
+/* Primary card */
+.film-card {
+  border: 1px solid rgba(196, 145, 42, 0.13);
+  background: linear-gradient(160deg, rgba(16, 14, 11, 0.97) 0%, rgba(9, 8, 12, 0.99) 100%);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.72);
 }
 
+/* Lighter border variant */
+.film-border {
+  border: 1px solid rgba(196, 145, 42, 0.1);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Corner bracket marks — uses ::before/::after */
+.film-corners {
+  position: relative;
+}
+.film-corners::before,
+.film-corners::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: rgba(196, 145, 42, 0.42);
+  border-style: solid;
+  pointer-events: none;
+  z-index: 1;
+}
+.film-corners::before {
+  top: 8px;
+  left: 8px;
+  border-width: 1px 0 0 1px;
+}
+.film-corners::after {
+  bottom: 8px;
+  right: 8px;
+  border-width: 0 1px 1px 0;
+}
+
+/* Radial vignette overlay — needs position:relative on parent */
+.film-vignette::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 36%, rgba(5, 4, 8, 0.9) 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Scene / technical label — tiny mono uppercase amber */
+.scene-label {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(196, 145, 42, 0.68);
+  line-height: 1;
+}
+
+/* Even smaller technical metadata */
+.film-meta {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.52rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(196, 145, 42, 0.38);
+}
+
+/* Bordered badge / stamp */
+.film-stamp {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.48rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(196, 145, 42, 0.52);
+  border: 1px solid rgba(196, 145, 42, 0.28);
+  padding: 2px 8px;
+  display: inline-block;
+}
+
+/* Sprocket hole decoration */
+.sprocket {
+  display: inline-block;
+  width: 10px;
+  height: 8px;
+  border-radius: 2px;
+  border: 1px solid rgba(196, 145, 42, 0.32);
+  flex-shrink: 0;
+}
+
+/* Media — cinematic desaturation */
+.neo-media {
+  filter: grayscale(0.5) contrast(1.3) brightness(0.78) saturate(0.5);
+}
+.neo-media-high {
+  filter: grayscale(0.72) contrast(1.42) brightness(0.64) saturate(0.32);
+}
+
+/* Card image — reveal color on hover via group */
+.card-img-reveal {
+  filter: grayscale(0.72) contrast(1.42) brightness(0.64) saturate(0.32);
+  transition: filter 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.group:hover .card-img-reveal {
+  filter: grayscale(0.06) contrast(1.08) brightness(0.88) saturate(1.0);
+}
+
+/* Reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition-property: opacity, transform;
+  transition-duration: 900ms;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
 .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
 
+/* Amber accent top line on cards */
+.film-top-line::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(196, 145, 42, 0.7) 30%, rgba(196, 145, 42, 0.7) 70%, transparent);
+  pointer-events: none;
+}
+
+/* ====== Legacy Compatibility ====== */
 .cinematic-border {
-  border: 1px solid rgba(29, 29, 31, 0.08);
-  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(196, 145, 42, 0.12);
+  background: rgba(12, 10, 8, 0.97);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.65);
+}
+.noir-panel {
+  border: 1px solid rgba(196, 145, 42, 0.13);
+  background: linear-gradient(160deg, rgba(16, 14, 11, 0.97) 0%, rgba(9, 8, 12, 0.99) 100%);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.72);
+}
+.noir-rain {
+  position: relative;
+  overflow: hidden;
+}
+.neon-outline {
+  box-shadow:
+    inset 0 0 0 1px rgba(43, 231, 255, 0.28),
+    0 0 0 1px rgba(43, 231, 255, 0.18),
+    0 0 24px rgba(43, 231, 255, 0.2);
+}
+.neon-text {
+  color: #9cf2ff;
+  text-shadow: 0 0 4px rgba(43, 231, 255, 0.32);
 }

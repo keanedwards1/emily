@@ -16,7 +16,7 @@ export function IntakeForm() {
     const scope = formData.get("scope")?.toString().trim() ?? "";
     const message = formData.get("message")?.toString().trim() ?? "";
 
-    const subject = encodeURIComponent(`Project Inquiry - ${name || "New Lead"}`);
+    const subject = encodeURIComponent(`Project Inquiry — ${name || "New Lead"}`);
     const body = encodeURIComponent(
       [
         `Name: ${name}`,
@@ -33,69 +33,86 @@ export function IntakeForm() {
     setStatus("ready");
   }
 
+  const inputClass =
+    "w-full bg-void border border-film/15 px-4 py-3 font-mono text-sm text-silver placeholder:text-fog/30 outline-none transition focus:border-film/50 focus:bg-char";
+
   return (
-    <form onSubmit={handleSubmit} className="space-y-4 rounded-[1.75rem] border border-black/10 bg-white p-6 sm:p-8">
-      <div className="grid gap-4 sm:grid-cols-2">
-        <label className="space-y-1 text-sm text-coal/80">
-          Name
+    <form
+      onSubmit={handleSubmit}
+      className="film-card film-corners relative p-6 sm:p-8 space-y-5"
+    >
+      {/* Form header */}
+      <div className="flex items-center gap-3 mb-6 pb-5 border-b border-film/10">
+        <span className="sprocket" />
+        <span className="scene-label">Intake Form</span>
+        <div className="flex-1 h-px bg-film/10" />
+        <span className="film-meta text-fog/35">FORM-EM-001</span>
+      </div>
+
+      <div className="grid gap-5 sm:grid-cols-2">
+        <label className="block space-y-2">
+          <span className="scene-label text-fog/60">Name</span>
           <input
             required
             name="name"
-            className="w-full rounded-xl border border-black/15 bg-porcelain px-3 py-2 text-coal outline-none transition focus:border-copper/70"
+            className={inputClass}
             placeholder="Your name"
           />
         </label>
-        <label className="space-y-1 text-sm text-coal/80">
-          Email
+        <label className="block space-y-2">
+          <span className="scene-label text-fog/60">Email</span>
           <input
             required
             type="email"
             name="email"
-            className="w-full rounded-xl border border-black/15 bg-porcelain px-3 py-2 text-coal outline-none transition focus:border-copper/70"
+            className={inputClass}
             placeholder="you@company.com"
           />
         </label>
       </div>
-      <div className="grid gap-4 sm:grid-cols-2">
-        <label className="space-y-1 text-sm text-coal/80">
-          Timeline
+
+      <div className="grid gap-5 sm:grid-cols-2">
+        <label className="block space-y-2">
+          <span className="scene-label text-fog/60">Timeline</span>
           <input
             name="timeline"
-            className="w-full rounded-xl border border-black/15 bg-porcelain px-3 py-2 text-coal outline-none transition focus:border-copper/70"
-            placeholder="Q2 2026"
+            className={inputClass}
+            placeholder="Q3 2026"
           />
         </label>
-        <label className="space-y-1 text-sm text-coal/80">
-          Scope
+        <label className="block space-y-2">
+          <span className="scene-label text-fog/60">Scope</span>
           <input
             name="scope"
-            className="w-full rounded-xl border border-black/15 bg-porcelain px-3 py-2 text-coal outline-none transition focus:border-copper/70"
+            className={inputClass}
             placeholder="Pilot, short, branded film"
           />
         </label>
       </div>
-      <label className="space-y-1 text-sm text-coal/80">
-        Project details
+
+      <label className="block space-y-2">
+        <span className="scene-label text-fog/60">Project Details</span>
         <textarea
           required
           name="message"
           rows={6}
-          className="w-full rounded-xl border border-black/15 bg-porcelain px-3 py-2 text-coal outline-none transition focus:border-copper/70"
-          placeholder="Share goals, audience, desired deliverables, and budget range."
+          className={inputClass}
+          placeholder="Goals, audience, deliverables, and budget range."
         />
       </label>
-      <div className="flex flex-wrap items-center gap-3">
+
+      <div className="flex flex-wrap items-center gap-4 pt-2">
         <button
           type="submit"
-          className="rounded-full bg-copper px-6 py-3 text-sm font-semibold text-coal transition hover:bg-ember hover:text-porcelain"
+          className="border border-film/60 bg-film/10 px-8 py-3 font-mono text-[0.65rem] tracking-[0.2em] uppercase text-film hover:bg-film hover:text-void transition-all duration-200"
         >
-          Start Inquiry by Email
+          Send Inquiry
         </button>
-        {status === "ready" ? (
-          <p className="text-xs tracking-[0.08em] text-ember">
-            Email draft opened with your project details.
-          </p>
-        ) : null}
+        {status === "ready" && (
+          <span className="scene-label text-film/70">
+            ✓ Email draft opened.
+          </span>
+        )}
       </div>
     </form>
   );
