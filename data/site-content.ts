@@ -16,7 +16,7 @@ export const cinematicStats = [
 export const featuredFilmContributions = [
   {
     title: "Athena Saves Christmas",
-    image: "https://picsum.photos/seed/athena-saves-christmas/900/1200",
+    image: "/images/athena-saves-christmas.jpg",
     role: "Production Support",
     description:
       "Worked on set for Athena Saves Christmas, assisting the director and supporting in-person casting to ensure smooth production and talent coordination.",
@@ -25,7 +25,7 @@ export const featuredFilmContributions = [
   },
   {
     title: "Love Me Dead",
-    image: "https://picsum.photos/seed/love-me-dead/900/1200",
+    image: "/images/love-me-dead.jpg",
     role: "Editorial Collaboration",
     description:
       "Collaborated on Love Me Dead by providing editing notes for the director and editor, offering detailed feedback to refine the final cut.",
@@ -34,7 +34,7 @@ export const featuredFilmContributions = [
   },
   {
     title: "Kenosha Burning",
-    image: "https://picsum.photos/seed/kenosha-burning/900/1200",
+    image: "/images/kenosha-burning.png",
     role: "Research Contributor",
     description:
       "Contributed to the documentary Kenosha Burning by analyzing records and interviews, then conducting in-depth event research to support story development.",
@@ -47,7 +47,7 @@ export const pilotSeries = [
   {
     title: "Drop Dead Trailer",
     image: "https://picsum.photos/seed/drop-dead-trailer/1200/700",
-    link: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    link: "https://youtu.be/mNg9MfCsh_A",
     phase: "Development + Trailer Build",
     description:
       "Theme: Drama and dark comedy. A young high school student, Tommy, loses a friend to an overdose and struggles to find meaning in life. He encounters Death and forms a unique bond, ultimately restoring hope for the future.",
@@ -55,7 +55,7 @@ export const pilotSeries = [
   {
     title: "Drop Dead Pilot",
     image: "https://picsum.photos/seed/drop-dead-pilot/1200/700",
-    link: "https://www.youtube.com/watch?v=3JZ_D3ELwOQ",
+    link: "https://youtu.be/HsNIFHfJFD4",
     phase: "Pilot Episode Production",
     description:
       "Served as the producer for the pilot episode of Drop Dead, overseeing cast and crew coordination, production schedules, and creative execution from prep through delivery.",
@@ -66,35 +66,35 @@ export const videoProjects = [
   {
     title: "marINSANITY Episode 55",
     thumb: "https://picsum.photos/seed/marinsanity/1200/675",
-    youtube: "https://www.youtube.com/watch?v=YbJOTdZBX1g",
+    youtube: "https://youtu.be/4WeyDqIa8mQ",
     description:
       "Operated as the switcher for the live audience recording of marINSANITY, managing real-time camera transitions and ensuring seamless live production.",
   },
   {
     title: "Alpha Xi Delta Recruitment Video",
     thumb: "https://picsum.photos/seed/alphaxi/1200/675",
-    youtube: "https://www.youtube.com/watch?v=9bZkp7q19f0",
+    youtube: "https://youtu.be/ZqgC3DsZiXU",
     description:
       "Served as producer for the Alpha Xi Delta recruitment video, leading execution and post-production to deliver a polished, high-energy piece.",
   },
   {
     title: "Rachel and Matthew's Wedding Video",
     thumb: "https://picsum.photos/seed/wedding-rachel-matthew/1200/675",
-    youtube: "https://www.youtube.com/watch?v=C0DPdy98e4c",
+    youtube: "https://youtu.be/GoM-a5nHePY",
     description:
       "Produced this wedding film as a freelance project, handling process, direction, filming, edit, and sound for a personalized final video.",
   },
   {
     title: "Archie Williams Graduation",
     thumb: "https://picsum.photos/seed/archie-grad/1200/675",
-    youtube: "https://www.youtube.com/watch?v=fLexgOxsZu0",
+    youtube: "https://youtu.be/32nznpOfcF8",
     description:
       "Served as videographer for the Archie Williams High School graduation, capturing key moments and delivering a clear, cinematic event recap.",
   },
   {
     title: "Religious Studies Video",
     thumb: "https://picsum.photos/seed/religious-studies/1200/675",
-    youtube: "https://www.youtube.com/watch?v=2Vv-BfVoq4g",
+    youtube: "https://youtu.be/D6tK63s3QnM",
     description:
       "Created an educational classroom feature with a documentary-style approach, balancing interviews, coverage, and narrative clarity.",
   },

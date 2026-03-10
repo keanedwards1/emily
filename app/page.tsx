@@ -8,6 +8,7 @@ import {
   pilotSeries,
   videoProjects,
 } from "@/data/site-content";
+import { toYouTubeEmbedUrl } from "@/lib/youtube";
 
 export const metadata: Metadata = {
   title: "Home",
@@ -248,7 +249,7 @@ export default function Home() {
                       alt={`${project.title} production still`}
                       width={900}
                       height={1200}
-                      className="card-img-reveal h-72 w-full object-cover"
+                      className="card-img-reveal aspect-[2/3] w-full object-contain bg-void/65 p-2"
                     />
                     {/* Director's Cut badge on hover */}
                     <div className="absolute top-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity duration-400">
@@ -319,35 +320,51 @@ export default function Home() {
 
             {/* Right: cards */}
             <div className="space-y-5">
-              {pilotSeries.map((item, index) => (
-                <Reveal key={item.title} delay={120 * (index + 1)}>
-                  <article className="group film-card overflow-hidden">
-                    <div className="h-px bg-gradient-to-r from-transparent via-film/65 to-transparent" />
-                    <div className="relative overflow-hidden">
-                      <Image
-                        src={item.image}
-                        alt={`${item.title} production still`}
-                        width={1200}
-                        height={700}
-                        className="card-img-reveal h-52 w-full object-cover"
-                      />
-                    </div>
-                    <div className="p-5 space-y-2">
-                      <p className="scene-label text-fog/55">{item.phase}</p>
-                      <h3 className="font-serif text-3xl text-chalk leading-tight">{item.title}</h3>
-                      <p className="text-sm leading-relaxed text-silver/55">{item.description}</p>
-                      <a
-                        href={item.link}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="inline-block mt-2 border border-film/35 px-4 py-2 font-mono text-[0.58rem] tracking-[0.18em] uppercase text-film/80 hover:bg-film hover:text-void transition-all duration-200"
-                      >
-                        {item.title.toLowerCase().includes("trailer") ? "Watch Trailer ↗" : "Watch Pilot Episode ↗"}
-                      </a>
-                    </div>
-                  </article>
-                </Reveal>
-              ))}
+              {pilotSeries.map((item, index) => {
+                const embedUrl = toYouTubeEmbedUrl(item.link);
+
+                return (
+                  <Reveal key={item.title} delay={120 * (index + 1)}>
+                    <article className="group film-card overflow-hidden">
+                      <div className="h-px bg-gradient-to-r from-transparent via-film/65 to-transparent" />
+                      <div className="relative overflow-hidden aspect-video bg-void/80">
+                        {embedUrl ? (
+                          <iframe
+                            src={embedUrl}
+                            title={`${item.title} video`}
+                            className="h-full w-full"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerPolicy="strict-origin-when-cross-origin"
+                            allowFullScreen
+                          />
+                        ) : (
+                          <Image
+                            src={item.image}
+                            alt={`${item.title} production still`}
+                            width={1200}
+                            height={700}
+                            className="card-img-reveal h-full w-full object-cover"
+                          />
+                        )}
+                      </div>
+                      <div className="p-5 space-y-2">
+                        <p className="scene-label text-fog/55">{item.phase}</p>
+                        <h3 className="font-serif text-3xl text-chalk leading-tight">{item.title}</h3>
+                        <p className="text-sm leading-relaxed text-silver/55">{item.description}</p>
+                        <a
+                          href={item.link}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-block mt-2 border border-film/35 px-4 py-2 font-mono text-[0.58rem] tracking-[0.18em] uppercase text-film/80 hover:bg-film hover:text-void transition-all duration-200"
+                        >
+                          {item.title.toLowerCase().includes("trailer") ? "Watch Trailer ↗" : "Watch Pilot Episode ↗"}
+                        </a>
+                      </div>
+                    </article>
+                  </Reveal>
+                );
+              })}
             </div>
           </div>
         </div>
@@ -373,32 +390,42 @@ export default function Home() {
           </Reveal>
 
           <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
-            {videoProjects.slice(0, 3).map((video, index) => (
-              <Reveal key={video.title} delay={90 * (index + 1)}>
-                <article className="group film-card overflow-hidden flex flex-col">
-                  <div className="h-px bg-gradient-to-r from-transparent via-film/65 to-transparent" />
-                  <div className="relative overflow-hidden">
-                    <Image
-                      src={video.thumb}
-                      alt={`${video.title} thumbnail`}
-                      width={1200}
-                      height={675}
-                      className="card-img-reveal aspect-video w-full object-cover"
-                    />
-                    {/* Play button overlay */}
-                    <div className="absolute inset-0 grid place-items-center bg-void/20 transition group-hover:bg-void/5">
-                      <div className="h-11 w-11 border border-film/50 grid place-items-center bg-void/70 group-hover:border-film group-hover:bg-film/20 transition-all duration-300">
-                        <span className="film-meta text-film">▶</span>
-                      </div>
+            {videoProjects.slice(0, 3).map((video, index) => {
+              const embedUrl = toYouTubeEmbedUrl(video.youtube);
+
+              return (
+                <Reveal key={video.title} delay={90 * (index + 1)}>
+                  <article className="group film-card overflow-hidden flex flex-col">
+                    <div className="h-px bg-gradient-to-r from-transparent via-film/65 to-transparent" />
+                    <div className="relative overflow-hidden aspect-video bg-void/80">
+                      {embedUrl ? (
+                        <iframe
+                          src={embedUrl}
+                          title={`${video.title} video`}
+                          className="h-full w-full"
+                          loading="lazy"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                          referrerPolicy="strict-origin-when-cross-origin"
+                          allowFullScreen
+                        />
+                      ) : (
+                        <Image
+                          src={video.thumb}
+                          alt={`${video.title} thumbnail`}
+                          width={1200}
+                          height={675}
+                          className="card-img-reveal h-full w-full object-cover"
+                        />
+                      )}
                     </div>
-                  </div>
-                  <div className="flex flex-1 flex-col gap-2 p-4">
-                    <h3 className="font-serif text-xl text-chalk leading-tight">{video.title}</h3>
-                    <p className="text-sm leading-relaxed text-silver/50 flex-1">{video.description}</p>
-                  </div>
-                </article>
-              </Reveal>
-            ))}
+                    <div className="flex flex-1 flex-col gap-2 p-4">
+                      <h3 className="font-serif text-xl text-chalk leading-tight">{video.title}</h3>
+                      <p className="text-sm leading-relaxed text-silver/50 flex-1">{video.description}</p>
+                    </div>
+                  </article>
+                </Reveal>
+              );
+            })}
           </div>
 
           <Reveal delay={260}>
