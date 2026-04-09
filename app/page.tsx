@@ -26,7 +26,20 @@ const personSchema = {
   url: "https://emily-murotake-portfolio.vercel.app",
 };
 
+const betweenTheLinesStillPaths = [
+  "/images/between-the-lines-behind-the-scenes/between-the-lines-1.png",
+  "/images/between-the-lines-behind-the-scenes/between-the-lines-2.png",
+  "/images/between-the-lines-behind-the-scenes/between-the-lines-3.png",
+  "/images/between-the-lines-behind-the-scenes/between-the-lines-4.png",
+  "/images/between-the-lines-behind-the-scenes/between-the-lines-5.png",
+  "/images/between-the-lines-behind-the-scenes/between-the-lines-6.png",
+];
+
 export default function Home() {
+  const betweenTheLinesEmbed = toYouTubeEmbedUrl(
+    "https://youtu.be/F1h62GYEN2w?si=m9C6jBN513RzPG3-",
+  );
+
   return (
     <main>
 
@@ -163,45 +176,46 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── STATS ─────────────────────────────────────────── */}
-      <section className="py-20 sm:py-24 border-y border-film/10 bg-char/30">
-        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      {false && (
+        <section className="py-20 sm:py-24 border-y border-film/10 bg-char/30">
+          <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
 
-          {/* Header */}
-          <div className="flex items-center gap-4 mb-12">
-            <span className="sprocket" />
-            <span className="sprocket" />
-            <span className="scene-label">Production Record</span>
-            <div className="flex-1 h-px bg-film/12" />
-          </div>
+            {/* Header */}
+            <div className="flex items-center gap-4 mb-12">
+              <span className="sprocket" />
+              <span className="sprocket" />
+              <span className="scene-label">Production Record</span>
+              <div className="flex-1 h-px bg-film/12" />
+            </div>
 
-          {/* Dot-leader stats */}
-          <div className="space-y-8">
-            {cinematicStats.map((item, index) => (
-              <Reveal key={item.label} delay={80 * (index + 1)}>
-                <div className="flex items-baseline gap-3">
-                  <p className="film-meta text-fog/50 flex-shrink-0 min-w-0 w-auto">
-                    {item.label}
-                  </p>
-                  <div
-                    className="flex-1 mb-[0.2em]"
-                    style={{
-                      borderBottom: "1px dotted rgba(196, 145, 42, 0.14)",
-                      minWidth: "2rem",
-                    }}
-                  />
-                  <p
-                    className="font-serif text-chalk leading-none flex-shrink-0 tabular-nums"
-                    style={{ fontSize: "clamp(2.8rem, 6vw, 5.5rem)" }}
-                  >
-                    {item.value}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
+            {/* Dot-leader stats */}
+            <div className="space-y-8">
+              {cinematicStats.map((item, index) => (
+                <Reveal key={item.label} delay={80 * (index + 1)}>
+                  <div className="flex items-baseline gap-3">
+                    <p className="film-meta text-fog/50 flex-shrink-0 min-w-0 w-auto">
+                      {item.label}
+                    </p>
+                    <div
+                      className="flex-1 mb-[0.2em]"
+                      style={{
+                        borderBottom: "1px dotted rgba(196, 145, 42, 0.14)",
+                        minWidth: "2rem",
+                      }}
+                    />
+                    <p
+                      className="font-serif text-chalk leading-none flex-shrink-0 tabular-nums"
+                      style={{ fontSize: "clamp(2.8rem, 6vw, 5.5rem)" }}
+                    >
+                      {item.value}
+                    </p>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* ── FILM CONTRIBUTIONS ────────────────────────────── */}
       <section className="py-20 sm:py-24">
@@ -370,6 +384,102 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── BETWEEN THE LINES ─────────────────────────────── */}
+      <section className="py-20 sm:py-24 border-b border-film/10 bg-char/25">
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="max-w-5xl mb-10">
+              <div className="flex items-center gap-3 mb-4">
+                <span className="sprocket" />
+                <span className="sprocket" />
+                <span className="scene-label">Scene 004 —&nbsp;</span>
+                <span className="scene-label text-fog/55">Between The Lines</span>
+                <div className="h-px w-16 bg-film/12" />
+              </div>
+              <div className="h-px w-12 bg-film/50 mb-5" />
+              <h2 className="font-serif text-[clamp(2.2rem,5vw,4.2rem)] leading-[0.95] text-chalk mb-4">
+                Between The Lines: Short Film
+              </h2>
+              <p className="text-base text-silver/55 leading-relaxed sm:text-lg max-w-4xl">
+                &quot;Between the Lines&quot; is a metafictional script where Owen, a seemingly
+                perfect protagonist in an idyllic small town, begins to notice bizarre
+                inconsistencies in his reality, leading him to suspect his life is being
+                controlled. As the story unfolds, he discovers he&apos;s a character in a novel
+                being written by an overwhelmed author, and together they confront themes of
+                free will, control, and self-identity.
+              </p>
+            </div>
+          </Reveal>
+
+          <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
+            <Reveal delay={90}>
+              <article className="film-card overflow-hidden">
+                <div className="h-px bg-gradient-to-r from-transparent via-film/65 to-transparent" />
+                <div className="relative overflow-hidden aspect-video bg-void/80">
+                  {betweenTheLinesEmbed ? (
+                    <iframe
+                      src={betweenTheLinesEmbed}
+                      title="Between The Lines short film"
+                      className="h-full w-full"
+                      loading="lazy"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerPolicy="strict-origin-when-cross-origin"
+                      allowFullScreen
+                    />
+                  ) : (
+                    <Image
+                      src={betweenTheLinesStillPaths[0]}
+                      alt="Between The Lines production still"
+                      width={1200}
+                      height={675}
+                      className="card-img-reveal h-full w-full object-cover"
+                    />
+                  )}
+                </div>
+                <div className="p-5">
+                </div>
+              </article>
+            </Reveal>
+
+            <Reveal delay={160}>
+              <div className="film-card p-5 sm:p-6 space-y-4">
+                <p className="text-sm leading-relaxed text-silver/55">
+                  These images capture the creative journey of bringing Between the Lines to
+                  life. As the director, I worked closely with my crew and cast to craft each
+                  scene, from reviewing shots on set to guiding pivotal moments with our
+                  talented actors.
+                </p>
+                <p className="text-sm leading-relaxed text-silver/55">
+                  As the creator, writer, and director of Between the Lines, I oversaw the
+                  project from concept to completion, collaborating with a dedicated crew to
+                  bring the story to life. We successfully raised funds to cover permits,
+                  equipment, and other essentials. The result was a rewarding showcase at a
+                  local film festival and a live broadcast on Marin Television.
+                </p>
+              </div>
+            </Reveal>
+          </div>
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {betweenTheLinesStillPaths.map((imagePath, index) => (
+              <Reveal key={imagePath} delay={60 * (index + 1)}>
+                <article className="group film-card overflow-hidden">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-void/80">
+                    <Image
+                      src={imagePath}
+                      alt={`Between The Lines behind the scenes ${index + 1}`}
+                      width={1200}
+                      height={900}
+                      className="bts-img-reveal h-full w-full object-cover"
+                    />
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ── VIDEO PROJECTS ────────────────────────────────── */}
       <section className="py-20 sm:py-24">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -378,7 +488,7 @@ export default function Home() {
               <div className="flex items-center gap-3 mb-4">
                 <span className="sprocket" />
                 <span className="sprocket" />
-                <span className="scene-label">Scene 004 —&nbsp;</span>
+                <span className="scene-label">Scene 005 —&nbsp;</span>
                 <span className="scene-label text-fog/55">Video Projects</span>
                 <div className="h-px w-16 bg-film/12" />
               </div>

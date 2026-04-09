@@ -170,10 +170,18 @@ h1, h2, h3, h4 {
 
 /* Card image — reveal color on hover via group */
 .card-img-reveal {
-  filter: grayscale(0.72) contrast(1.42) brightness(0.64) saturate(0.32);
+  filter: grayscale(0.62) contrast(1.36) brightness(0.7) saturate(0.42);
   transition: filter 0.85s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .group:hover .card-img-reveal {
+  filter: grayscale(0.06) contrast(1.08) brightness(0.88) saturate(1.0);
+}
+
+.bts-img-reveal {
+  filter: grayscale(0.4) contrast(1.28) brightness(0.76) saturate(0.62);
+  transition: filter 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.group:hover .bts-img-reveal {
   filter: grayscale(0.06) contrast(1.08) brightness(0.88) saturate(1.0);
 }
 
