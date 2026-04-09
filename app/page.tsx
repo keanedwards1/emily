@@ -39,22 +39,22 @@ export default function Home() {
           muted
           loop
           playsInline
-          preload="metadata"
+          preload="auto"
           poster="https://picsum.photos/seed/emily-cinematic-hero/1920/1080"
         >
           <source
-            src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+            src="/71122-537102350_tiny.mp4"
             type="video/mp4"
           />
         </video>
 
         {/* Layered gradients */}
-        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-void/50 via-void/72 to-void" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-void/20 via-void/45 to-void" />
         <div
           className="absolute inset-0 -z-10"
           style={{
             background:
-              "radial-gradient(ellipse at center, transparent 28%, rgba(7,6,10,0.92) 100%)",
+              "radial-gradient(ellipse at center, transparent 28%, rgba(7,6,10,0.62) 100%)",
           }}
         />
 
@@ -125,7 +125,7 @@ export default function Home() {
             className="max-w-md text-base text-silver/55 leading-relaxed sm:text-lg opacity-0 animate-rise"
             style={{ animationDelay: "440ms" }}
           >
-            Story-first production, built for pressure.
+            Writter, Director & Actor
           </p>
 
           {/* CTAs */}
