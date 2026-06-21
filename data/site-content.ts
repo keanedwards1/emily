@@ -241,30 +241,37 @@ export const aboutHighlights = [
   },
 ];
 
+// NOTE: years are best-guess placeholders — adjust to Emily's actual dates.
 export const timeline = [
   {
-    year: "2022",
-    title: "On-set Coordination and Cast Support",
+    year: "2021",
+    title: "Internships at Webber Studios & Lunar Door",
     detail:
-      "Expanded from project support into wider production logistics and talent-facing operations.",
+      "Built foundational skills in client relations, script development, editing, and technical operations.",
+  },
+  {
+    year: "2022",
+    title: "BA in Television Production, CSUN",
+    detail:
+      "Graduated from California State University, Northridge with a Minor in Business Management, and served as Communications VP of Alpha Xi Delta.",
   },
   {
     year: "2023",
-    title: "Editorial Collaboration in Narrative Projects",
+    title: "Wrote, Directed & Produced Her Own Work",
     detail:
-      "Began offering structured post notes and story coverage to tighten final deliveries.",
+      "Created, wrote, and directed the short film Between the Lines, and produced Drop Dead — managing all stages of production and its social media.",
   },
   {
     year: "2024",
-    title: "Pilot Production Leadership",
+    title: "Local Media: CMC of Marin & Mill Valley Film Festival",
     detail:
-      "Led production workflow for pilot content, coordinating crew structure, schedules, and delivery cadence.",
+      "Worked as a Station Associate at the Community Media Center of Marin and a Box Office Representative for the Mill Valley Film Festival.",
   },
   {
     year: "Now",
-    title: "Producer for Film, TV, and Digital Hybrid Work",
+    title: "Production Assistant at Industrial Light & Magic",
     detail:
-      "Operating at the intersection of cinematic storytelling and modern platform-ready content.",
+      "Supporting major studio productions at ILM, including F1, Spider-Man Noir, Jumanji, and Whalefall.",
   },
 ];
 
