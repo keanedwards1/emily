@@ -4,7 +4,7 @@ import { Reveal } from "@/components/reveal";
 
 export const metadata: Metadata = {
   title: "Message Sent",
-  description: "Your inquiry has been sent to Emily Murotake.",
+  description: "Your message has been sent to Emily Murotake.",
   robots: { index: false },
 };
 
@@ -24,7 +24,7 @@ export default function ThankYouPage() {
               <span className="sprocket" />
             </div>
 
-            <p className="scene-label text-film/80 mb-4">✓ Inquiry Received</p>
+            <p className="scene-label text-film/80 mb-4">✓ Message Received</p>
 
             <h1 className="font-serif text-[clamp(2.4rem,6vw,4rem)] leading-[0.95] text-chalk mb-5">
               That&apos;s a wrap.

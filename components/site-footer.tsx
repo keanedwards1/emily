@@ -36,7 +36,6 @@ export function SiteFooter() {
             {[
               { label: "Work", href: "/work" },
               { label: "About", href: "/about" },
-              { label: "Services", href: "/services" },
               { label: "Contact", href: "/contact" },
             ].map((item) => (
               <div key={item.href}>

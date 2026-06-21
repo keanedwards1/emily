@@ -14,8 +14,8 @@ export default function ContactPage() {
     <main>
       <PageBanner
         eyebrow="Contact"
-        title="Start your next project."
-        subtitle="Share your scope, timeline, and vision. The form routes directly to Emily's inbox — expect a response within two business days."
+        title="Get in touch."
+        subtitle="For collaborations, opportunities, or just to say hello — the form routes directly to Emily's inbox. Expect a reply within two business days."
         image="https://picsum.photos/seed/contact-banner-emily/2200/1200"
         sceneNumber="001"
       />
@@ -37,7 +37,7 @@ export default function ContactPage() {
                 </div>
                 <div className="h-px w-12 bg-film/50 mb-4" />
                 <h2 className="font-serif text-[clamp(2rem,4vw,3rem)] leading-[0.95] text-chalk">
-                  Book Emily
+                  Reach Emily
                 </h2>
               </div>
 
@@ -75,10 +75,10 @@ export default function ContactPage() {
 
               {/* Note */}
               <div className="mt-auto border border-film/10 bg-void/50 p-4">
-                <p className="film-meta text-fog/40 mb-2">Best Inquiries Include</p>
+                <p className="film-meta text-fog/40 mb-2">Open To</p>
                 <p className="text-sm leading-relaxed text-silver/50">
-                  Project type, production dates, core deliverables, and budget
-                  range. The clearer the brief, the faster scoping can start.
+                  Production roles, creative collaborations, freelance work, and
+                  conversations about film, TV, and digital storytelling.
                 </p>
               </div>
             </div>

@@ -20,7 +20,7 @@ export function IntakeForm() {
       className="film-card film-corners relative p-6 sm:p-8 space-y-5"
     >
       {/* FormSubmit configuration */}
-      <input type="hidden" name="_subject" value="New Project Inquiry — emilymurotake.com" />
+      <input type="hidden" name="_subject" value="New message from emilymurotake.com" />
       <input type="hidden" name="_template" value="table" />
       <input
         type="hidden"
@@ -60,33 +60,23 @@ export function IntakeForm() {
         </label>
       </div>
 
-      <div className="grid gap-5 sm:grid-cols-2">
-        <label className="block space-y-2">
-          <span className="scene-label text-fog/60">Timeline</span>
-          <input
-            name="timeline"
-            className={inputClass}
-            placeholder="Q3 2026"
-          />
-        </label>
-        <label className="block space-y-2">
-          <span className="scene-label text-fog/60">Scope</span>
-          <input
-            name="scope"
-            className={inputClass}
-            placeholder="Pilot, short, branded film"
-          />
-        </label>
-      </div>
+      <label className="block space-y-2">
+        <span className="scene-label text-fog/60">Subject</span>
+        <input
+          name="subject"
+          className={inputClass}
+          placeholder="What's this about?"
+        />
+      </label>
 
       <label className="block space-y-2">
-        <span className="scene-label text-fog/60">Project Details</span>
+        <span className="scene-label text-fog/60">Message</span>
         <textarea
           required
           name="message"
           rows={6}
           className={inputClass}
-          placeholder="Goals, audience, deliverables, and budget range."
+          placeholder="Share a few details — Emily will get back to you."
         />
       </label>
 
@@ -95,7 +85,7 @@ export function IntakeForm() {
           type="submit"
           className="border border-film/60 bg-film/10 px-8 py-3 font-mono text-[0.65rem] tracking-[0.2em] uppercase text-film hover:bg-film hover:text-void transition-all duration-200"
         >
-          Send Inquiry
+          Send Message
         </button>
       </div>
     </form>

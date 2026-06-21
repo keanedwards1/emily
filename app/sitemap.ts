@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://emily-murotake-portfolio.vercel.app";
 
-  const pages = ["", "/about", "/work", "/services", "/contact"];
+  const pages = ["", "/about", "/work", "/contact"];
 
   return pages.map((page, index) => ({
     url: `${baseUrl}${page}`,

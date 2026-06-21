@@ -2,7 +2,6 @@ export const navItems = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Work", href: "/work" },
-  { label: "Services", href: "/services" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -278,50 +277,5 @@ export const timeline = [
     title: "Production Assistant at Industrial Light & Magic",
     detail:
       "Supporting major studio productions at ILM, including F1, Spider-Man Noir, Jumanji, and Whalefall.",
-  },
-];
-
-export const services = [
-  {
-    title: "Development Producing",
-    list: [
-      "Concept shaping and treatment support",
-      "Deck and package refinement",
-      "Pilot or short-form planning",
-    ],
-  },
-  {
-    title: "Production Management",
-    list: [
-      "Crew and talent coordination",
-      "Production schedules and call flows",
-      "Set-day continuity and risk handling",
-    ],
-  },
-  {
-    title: "Post + Delivery Oversight",
-    list: [
-      "Editorial note rounds",
-      "Creative continuity and story polish",
-      "Platform delivery and rollout support",
-    ],
-  },
-];
-
-export const faq = [
-  {
-    question: "What kind of projects are the best fit?",
-    answer:
-      "Narrative shorts, pilots, documentary segments, and branded video where story quality and production discipline both matter.",
-  },
-  {
-    question: "Can Emily work with pre-existing teams?",
-    answer:
-      "Yes. She can plug into established creative teams and run producing operations without disrupting your process.",
-  },
-  {
-    question: "Do you support social cut-downs after launch?",
-    answer:
-      "Yes. Social adaptations and supporting deliverables can be scoped into post-production planning.",
   },
 ];

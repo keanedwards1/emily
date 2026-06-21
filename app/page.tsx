@@ -156,7 +156,7 @@ export default function Home() {
               href="/contact"
               className="border border-silver/15 px-8 py-3 font-mono text-[0.62rem] tracking-[0.22em] uppercase text-silver/60 hover:border-silver/40 hover:text-silver transition-all duration-200"
             >
-              Start a Project
+              Get in Touch
             </Link>
           </div>
 

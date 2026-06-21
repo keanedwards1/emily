@@ -25,11 +25,11 @@ const monoFont = Space_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://emily-murotake-portfolio.vercel.app"),
   title: {
-    default: "Emily Murotake | Producer Portfolio",
+    default: "Emily Murotake | Film & TV Portfolio",
     template: "%s | Emily Murotake",
   },
   description:
-    "Cinematic producer portfolio for Emily Murotake featuring film contributions, pilot development, and full-cycle production services.",
+    "Portfolio of Emily Murotake — writer, director, and film & TV production professional, with credits across narrative film, TV, and digital work.",
   keywords: [
     "Emily Murotake",
     "film portfolio",
