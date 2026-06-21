@@ -154,7 +154,7 @@ export const bioParagraphs: BioSegment[][] = [
 
 // Concrete roles Emily leads/owns — distinct from the broader Skills list.
 export const capabilities = {
-  leads: ["Directing a Crew", "Writing", "Acting", "Casting", "Dailies"],
+  leads: ["Crew Direction", "Writing", "Acting", "Casting", "Dailies"],
   note: "Plus freelance, hands-on production support across a range of projects.",
 };
 
