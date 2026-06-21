@@ -152,6 +152,12 @@ export const bioParagraphs: BioSegment[][] = [
   ],
 ];
 
+// Concrete roles Emily leads/owns — distinct from the broader Skills list.
+export const capabilities = {
+  leads: ["Directing a Crew", "Writing", "Acting", "Casting", "Dailies"],
+  note: "Plus freelance, hands-on production support across a range of projects.",
+};
+
 export const skills = [
   "Film and Television Production",
   "Social Media Marketing and Branding",

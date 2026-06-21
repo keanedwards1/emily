@@ -6,6 +6,7 @@ import { Reveal } from "@/components/reveal";
 import {
   aboutHighlights,
   bioParagraphs,
+  capabilities,
   companiesWorkedWith,
   currentFocus,
   futureGoals,
@@ -132,6 +133,26 @@ export default function AboutPage() {
               <div className="flex-1 h-px bg-film/12" />
             </div>
             <div className="h-px w-12 bg-film/50 mb-10" />
+          </Reveal>
+
+          {/* What I Can Lead */}
+          <Reveal>
+            <div className="mb-10">
+              <p className="scene-label text-film/80 mb-5">What I Can Lead</p>
+              <div className="flex flex-wrap gap-3">
+                {capabilities.leads.map((item) => (
+                  <span
+                    key={item}
+                    className="border border-film/40 bg-film/5 px-4 py-2 font-mono text-[0.7rem] uppercase tracking-[0.12em] text-chalk/90 transition-colors duration-[850ms] ease-[cubic-bezier(0.16,1,0.3,1)] hover:bg-film hover:text-void"
+                  >
+                    {item}
+                  </span>
+                ))}
+              </div>
+              <p className="mt-5 text-sm leading-relaxed text-silver/55">
+                {capabilities.note}
+              </p>
+            </div>
           </Reveal>
 
           <div className="grid gap-8 lg:grid-cols-3">
