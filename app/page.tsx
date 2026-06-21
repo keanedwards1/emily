@@ -234,7 +234,7 @@ export default function Home() {
                 Recent contributions<br />with real creative impact.
               </h2>
               <p className="text-base text-silver/55 leading-relaxed max-w-2xl sm:text-lg">
-                A curated set of narrative and documentary projects — reframed with role clarity and production impact.
+                A curated set of narrative and documentary projects.
               </p>
             </div>
           </Reveal>

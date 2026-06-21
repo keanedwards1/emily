@@ -44,8 +44,8 @@ export default function ContactPage() {
               {/* Contact lines */}
               <div className="space-y-4">
                 {[
-                  { label: "Email", value: "hello@emilymurotake.com", href: "mailto:hello@emilymurotake.com" },
-                  { label: "Instagram", value: "@emilymurotake", href: "https://www.instagram.com" },
+                  { label: "Inquiries", value: "Use the form →", href: null },
+                  { label: "Instagram", value: "@emilymurotake", href: "https://www.instagram.com/emilymurotake/" },
                   { label: "Location", value: "SF Bay Area / Remote", href: null },
                   { label: "Response", value: "1–2 business days", href: null },
                 ].map((row) => (

@@ -53,14 +53,14 @@ export function SiteFooter() {
           {/* Contact */}
           <div className="space-y-2">
             <p className="scene-label mb-3 text-fog/50">Contact</p>
-            <a
-              href="mailto:hello@emilymurotake.com"
+            <Link
+              href="/contact"
               className="block font-mono text-[0.65rem] tracking-[0.1em] text-fog/55 hover:text-film transition-colors"
             >
-              hello@emilymurotake.com
-            </a>
+              Contact form →
+            </Link>
             <a
-              href="https://www.instagram.com"
+              href="https://www.instagram.com/emilymurotake/"
               target="_blank"
               rel="noreferrer"
               className="block font-mono text-[0.65rem] tracking-[0.1em] text-fog/55 hover:text-film transition-colors"

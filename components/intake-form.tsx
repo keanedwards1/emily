@@ -1,46 +1,35 @@
-"use client";
-
-import { FormEvent, useState } from "react";
+// Standard POST submission so FormSubmit's reCAPTCHA challenge runs.
+// Flow: submit → Google reCAPTCHA page → redirect to /contact/thank-you.
+//
+// SETUP: replace the action endpoint below with your FormSubmit hashed alias
+// (looks like https://formsubmit.co/el/xxxxxx). Get it by entering Emily's
+// email at formsubmit.co — this keeps her address out of the page source.
+// TEMPORARY: plain-email endpoint for first-time activation. After Emily
+// confirms the activation email, swap this for her hashed alias
+// (https://formsubmit.co/el/xxxxxx) to keep her address out of the page source.
+const FORMSUBMIT_ENDPOINT = "https://formsubmit.co/emilyemikobusiness@gmail.com";
 
 export function IntakeForm() {
-  const [status, setStatus] = useState<"idle" | "ready">("idle");
-
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const form = event.currentTarget;
-    const formData = new FormData(form);
-
-    const name = formData.get("name")?.toString().trim() ?? "";
-    const email = formData.get("email")?.toString().trim() ?? "";
-    const timeline = formData.get("timeline")?.toString().trim() ?? "";
-    const scope = formData.get("scope")?.toString().trim() ?? "";
-    const message = formData.get("message")?.toString().trim() ?? "";
-
-    const subject = encodeURIComponent(`Project Inquiry — ${name || "New Lead"}`);
-    const body = encodeURIComponent(
-      [
-        `Name: ${name}`,
-        `Email: ${email}`,
-        `Target timeline: ${timeline}`,
-        `Scope: ${scope}`,
-        "",
-        "Project details:",
-        message,
-      ].join("\n"),
-    );
-
-    window.location.href = `mailto:hello@emilymurotake.com?subject=${subject}&body=${body}`;
-    setStatus("ready");
-  }
-
   const inputClass =
     "w-full bg-void border border-film/15 px-4 py-3 font-mono text-sm text-silver placeholder:text-fog/30 outline-none transition focus:border-film/50 focus:bg-char";
 
   return (
     <form
-      onSubmit={handleSubmit}
+      action={FORMSUBMIT_ENDPOINT}
+      method="POST"
       className="film-card film-corners relative p-6 sm:p-8 space-y-5"
     >
+      {/* FormSubmit configuration */}
+      <input type="hidden" name="_subject" value="New Project Inquiry — emilymurotake.com" />
+      <input type="hidden" name="_template" value="table" />
+      <input
+        type="hidden"
+        name="_next"
+        value="https://emily-murotake-portfolio.vercel.app/contact/thank-you"
+      />
+      {/* Honeypot — bots fill this, humans never see it */}
+      <input type="text" name="_honey" className="hidden" tabIndex={-1} autoComplete="off" />
+
       {/* Form header */}
       <div className="flex items-center gap-3 mb-6 pb-5 border-b border-film/10">
         <span className="sprocket" />
@@ -108,11 +97,6 @@ export function IntakeForm() {
         >
           Send Inquiry
         </button>
-        {status === "ready" && (
-          <span className="scene-label text-film/70">
-            ✓ Email draft opened.
-          </span>
-        )}
       </div>
     </form>
   );

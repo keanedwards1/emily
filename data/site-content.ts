@@ -100,18 +100,144 @@ export const videoProjects = [
   },
 ];
 
+// Bio paragraphs as styled segments. `bold` / `italic` mirror Emily's own
+// emphasis from her written bio (project titles are bold + italic).
+export type BioSegment = { text: string; bold?: boolean; italic?: boolean };
+
+export const bioParagraphs: BioSegment[][] = [
+  [
+    { text: "I'm a dedicated television production graduate with a " },
+    {
+      text: "BA in Television Production and a Minor in Business Management",
+      bold: true,
+    },
+    {
+      text: " from California State University, Northridge. I bring creativity and technical expertise to every project, with experience in film production, social media management, and storytelling.",
+    },
+  ],
+  [
+    { text: "As Communications Vice President of " },
+    { text: "Alpha Xi Delta", bold: true },
+    {
+      text: ", I managed social platforms, led a team, and earned awards for social media engagement and public relations.",
+    },
+  ],
+  [
+    { text: "I've contributed to projects such as " },
+    { text: "Between the Lines", bold: true, italic: true },
+    {
+      text: ", a short film where I served as Creator, Writer, and Director. For ",
+    },
+    { text: "Drop Dead", bold: true, italic: true },
+    {
+      text: ", I managed all stages of production while running its social media channels to boost visibility and engage audiences.",
+    },
+  ],
+  [
+    {
+      text: "In addition, I've gained valuable experience through roles such as Station Associate at the ",
+    },
+    { text: "Community Media Center of Marin", bold: true },
+    { text: " and Box Office Representative for the " },
+    { text: "Mill Valley Film Festival.", bold: true },
+  ],
+  [
+    { text: "Earlier in my career, internships at " },
+    { text: "Webber Studios", bold: true },
+    { text: " and " },
+    { text: "Lunar Door", bold: true },
+    {
+      text: " cultivated my skills in client relations, script development, editing, and technical operations.",
+    },
+  ],
+];
+
+export const skills = [
+  "Film and Television Production",
+  "Social Media Marketing and Branding",
+  "Script Coverage and Story Development",
+  "Editing and Cinematography",
+  "Project and Team Management",
+];
+
+export const currentFocus =
+  "I'm focused on advancing my career in television, film, digital storytelling, and social media marketing. Where I can combine my creative and strategic abilities to connect with audiences and bring compelling stories to life.";
+
+export const futureGoals =
+  "I aspire to lead impactful media projects that combine creative storytelling with strategic outreach, fostering collaboration and inspiring audiences.";
+
+export const companiesWorkedWith = [
+  {
+    name: "Industrial Light & Magic",
+    logo: "/images/companies-worked-with/ilm.jpg",
+    role: "Production Assistant",
+  },
+  {
+    name: "Mill Valley Film Festival",
+    logo: "/images/companies-worked-with/mill valley film festival.png",
+    role: "Box Office Representative",
+  },
+  {
+    name: "Community Media Center of Marin",
+    logo: "/images/companies-worked-with/cmcm.jpg",
+    role: "Station Associate",
+  },
+  {
+    name: "Crazy Legs Productions",
+    logo: "/images/companies-worked-with/crazy legs.jpg",
+    role: "",
+  },
+  {
+    name: "Webber Films",
+    logo: "/images/companies-worked-with/webber films.png",
+    role: "",
+  },
+  {
+    name: "Lunar Door",
+    logo: "/images/companies-worked-with/lunar door.jpg",
+    role: "",
+  },
+];
+
+export const ilmCredits = [
+  {
+    title: "F1",
+    image: "/images/posters/f1.jpg",
+    role: "Production Assistant",
+    studio: "Industrial Light & Magic",
+  },
+  {
+    title: "Spider-Man Noir",
+    image: "/images/posters/spiderman-noir.jpg",
+    role: "Production Assistant",
+    studio: "Industrial Light & Magic",
+  },
+  {
+    title: "Jumanji",
+    image: "/images/posters/jumanji-open-world.jpg",
+    role: "Production Assistant",
+    studio: "Industrial Light & Magic",
+  },
+  {
+    title: "Whalefall",
+    image: "/images/posters/whalefall.jpg",
+    role: "Production Assistant",
+    studio: "Industrial Light & Magic",
+  },
+];
+
 export const aboutHighlights = [
   {
     label: "Core Focus",
-    value: "Narrative Film + TV + Branded Video",
+    value: "Film, TV, Digital Storytelling & Social Media",
   },
   {
-    label: "Leadership Style",
-    value: "Calm under pressure, exact with details",
+    label: "Roles",
+    value: "Creator, Writer, Director & Producer",
   },
   {
-    label: "Creative Edge",
-    value: "Editorial instincts inside production",
+    label: "Strengths",
+    value: "Story Development, Editing & Team Management",
   },
 ];
 
