@@ -231,10 +231,11 @@ export default function Home() {
               </div>
               <div className="h-px w-12 bg-film/50 mb-5" />
               <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-5">
-                Recent contributions<br />with real creative impact.
+                Featured Projects
               </h2>
-              <p className="text-base text-silver/55 leading-relaxed max-w-2xl sm:text-lg">
-                A curated set of narrative and documentary projects.
+              <p className="text-base text-silver/70 leading-relaxed max-w-2xl sm:text-lg">
+                A selection of film and documentary work spanning producing,
+                editing, and story research.
               </p>
             </div>
           </Reveal>
