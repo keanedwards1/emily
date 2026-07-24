@@ -268,9 +268,9 @@ export const timeline = [
   },
   {
     year: "2024",
-    title: "Local Media: CMC of Marin, Mill Valley & Crazy Leg",
+    title: "Local Media: CMCM, Mill Valley & Crazy Leg",
     detail:
-      "Joined the Community Media Center of Marin as a Station Associate, Editor & Videographer, worked the box office for the Mill Valley Film Festival, and served as a Set Personal Assistant for Crazy Leg Productions.",
+      "Joined the Community Media Center of Marin (CMCM) as a Station Associate, Editor & Videographer, worked the box office for the Mill Valley Film Festival, and served as a Set Personal Assistant for Crazy Leg Productions.",
   },
   {
     year: "Now",
