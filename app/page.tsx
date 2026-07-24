@@ -307,10 +307,10 @@ export default function Home() {
                 </div>
                 <div className="h-px w-12 bg-film/50 mb-5" />
                 <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-5">
-                  Drop Dead moved from concept to execution.
+                  Drop Dead
                 </h2>
-                <p className="text-base text-silver/55 leading-relaxed sm:text-lg">
-                  Trailer and pilot development with structured scheduling, production oversight, and creative continuity.
+                <p className="text-base text-silver/70 leading-relaxed sm:text-lg">
+                  A dark dramedy pilot Emily produced — from the trailer through the full pilot episode.
                 </p>
 
                 {/* Series data */}
