@@ -125,7 +125,7 @@ export const bioParagraphs: BioSegment[][] = [
     { text: "I've contributed to projects such as " },
     { text: "Between the Lines", bold: true, italic: true },
     {
-      text: ", a short film where I served as Creator, Writer, and Director. For ",
+      text: ", a short film where I served as Creator, Writer, Director, and Production Assistant. For ",
     },
     { text: "Drop Dead", bold: true, italic: true },
     {
@@ -188,12 +188,12 @@ export const companiesWorkedWith = [
     role: "Station Associate",
   },
   {
-    name: "Crazy Legs Productions",
+    name: "Crazy Leg Productions",
     logo: "/images/companies-worked-with/crazy legs.jpg",
     role: "",
   },
   {
-    name: "Webber Films",
+    name: "Webber Studios",
     logo: "/images/companies-worked-with/webber films.png",
     role: "",
   },
