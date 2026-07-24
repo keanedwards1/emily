@@ -16,8 +16,8 @@ export default function WorkPage() {
     <main>
       <PageBanner
         eyebrow="Work"
-        title="Selected film, pilot, and video projects."
-        subtitle="A complete portfolio spanning narrative film, live production, and digital storytelling — built with cinematic standards."
+        title="Selected work from Emily"
+        subtitle="A portfolio spanning film, production, and digital storytelling."
         image="https://picsum.photos/seed/work-banner-emily/2200/1200"
         sceneNumber="001"
       />
@@ -92,9 +92,9 @@ export default function WorkPage() {
               <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-4">
                 Drop Dead
               </h2>
-              <p className="text-base text-silver/55 leading-relaxed sm:text-lg">
-                Trailer and pilot episode work with end-to-end producing structure.
-              </p>
+{/*               <p className="text-base text-silver/55 leading-relaxed sm:text-lg">
+                Producer on the trailer and pilot.
+              </p> */}
             </div>
           </Reveal>
 
@@ -130,7 +130,7 @@ export default function WorkPage() {
                     <div className="flex flex-1 flex-col gap-3 p-5">
                       <p className="scene-label text-fog/55">{item.phase}</p>
                       <h3 className="font-serif text-3xl text-chalk leading-tight">{item.title}</h3>
-                      <p className="text-sm leading-relaxed text-silver/55 flex-1">{item.description}</p>
+                      <p className="text-base leading-relaxed text-silver/75 flex-1">{item.description}</p>
                       <a
                         href={item.link}
                         target="_blank"
@@ -165,7 +165,7 @@ export default function WorkPage() {
                 Industrial Light &amp; Magic
               </h2>
               <p className="text-base text-silver/55 leading-relaxed sm:text-lg">
-                Production assistant credits on major studio releases at ILM.
+                Production assistant on major studio releases at ILM.
               </p>
             </div>
           </Reveal>
