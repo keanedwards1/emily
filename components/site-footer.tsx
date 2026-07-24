@@ -27,7 +27,7 @@ export function SiteFooter() {
               Emily Murotake
             </p>
             <p className="film-meta text-fog/50">Film · TV · Digital Producer</p>
-            <p className="film-meta text-fog/40 mt-1">San Francisco Bay Area / Remote</p>
+            <p className="film-meta text-fog/40 mt-1">San Francisco Bay Area</p>
           </div>
 
           {/* Navigation */}
@@ -72,7 +72,7 @@ export function SiteFooter() {
         {/* Bottom bar */}
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between border-t border-film/8 pt-6">
           <p className="film-meta text-fog/35">
-            © MMXXVI Emily Murotake — All Rights Reserved
+            © {new Date().getFullYear()} Emily Murotake — All Rights Reserved
           </p>
           <p className="film-meta text-fog/25">
             PROD. NO. EM-2022 · EASTMAN COLOR NEGATIVE · 35MM · 2.39:1
