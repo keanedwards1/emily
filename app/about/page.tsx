@@ -39,7 +39,7 @@ export default function AboutPage() {
     <main>
       <PageBanner
         eyebrow="About"
-        title="Producer mindset, cinematic discipline."
+        title="Television production graduate, now at Industrial Light & Magic."
         subtitle="Detail-obsessed, endlessly organized, and never without a sense of humor — Emily writes, directs, and produces across film, TV, and digital."
         image="https://picsum.photos/seed/about-emily-banner/2000/1200"
         sceneNumber="001"
