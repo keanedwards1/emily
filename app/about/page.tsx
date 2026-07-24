@@ -385,7 +385,7 @@ export default function AboutPage() {
               </div>
               <h2 className="max-w-3xl font-serif leading-[0.95] text-chalk mb-8"
                 style={{ fontSize: "clamp(2rem,4.5vw,3.5rem)" }}>
-                Need a producer who keeps story ambition and practical execution aligned?
+                Have a project in mind? Let&rsquo;s talk.
               </h2>
               <div className="flex flex-wrap gap-4">
                 <Link
@@ -395,12 +395,12 @@ export default function AboutPage() {
                   Contact Emily
                 </Link>
                 <a
-                  href="https://www.youtube.com"
+                  href="/emily-murotake-resume.pdf"
                   target="_blank"
                   rel="noreferrer"
                   className="border border-silver/15 px-8 py-3 font-mono text-[0.62rem] tracking-[0.2em] uppercase text-silver/55 hover:border-silver/35 hover:text-silver transition-all duration-200"
                 >
-                  Resume / Reel ↗
+                  Resume ↗
                 </a>
               </div>
             </div>
