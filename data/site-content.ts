@@ -250,27 +250,27 @@ export const aboutHighlights = [
 export const timeline = [
   {
     year: "2021",
-    title: "Internships at Webber Studios & Lunar Door",
+    title: "Wrote & Directed Between the Lines",
     detail:
-      "Built foundational skills in client relations, script development, editing, and technical operations.",
+      "Created, wrote, and directed the short film Between the Lines — directing crew and actors across auditions, budgeting, shot lists, storyboards, script breakdown, production design, location scouting, editing, and sound.",
   },
   {
     year: "2022",
-    title: "BA in Television Production, CSUN",
+    title: "Produced Drop Dead, Internships & Graduation",
     detail:
-      "Graduated from California State University, Northridge with a Minor in Business Management, and served as Communications VP of Alpha Xi Delta.",
+      "Produced the pilot Drop Dead (financing, fundraising, and overseeing all stages of production), interned in story development at Lunar Door, and graduated from CSUN with a BA in Television Production and a Minor in Business Management.",
   },
   {
     year: "2023",
-    title: "Wrote, Directed & Produced Her Own Work",
+    title: "Personal Assistant & Film Internship at Webber Studios",
     detail:
-      "Created, wrote, and directed the short film Between the Lines, and produced Drop Dead — managing all stages of production and its social media.",
+      "Shadowed directors on set, assisted with casting, and delivered script coverage and editorial input on feature films through early 2023.",
   },
   {
     year: "2024",
-    title: "Local Media: CMC of Marin & Mill Valley Film Festival",
+    title: "Local Media: CMC of Marin, Mill Valley & Crazy Leg",
     detail:
-      "Worked as a Station Associate at the Community Media Center of Marin and a Box Office Representative for the Mill Valley Film Festival.",
+      "Joined the Community Media Center of Marin as a Station Associate, Editor & Videographer, worked the box office for the Mill Valley Film Festival, and served as a Set Personal Assistant for Crazy Leg Productions.",
   },
   {
     year: "Now",
