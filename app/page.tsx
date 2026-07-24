@@ -296,41 +296,43 @@ export default function Home() {
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 lg:items-start">
 
-            {/* Left: heading */}
-            <Reveal>
-              <div>
-                <div className="flex items-center gap-3 mb-4">
-                  <span className="sprocket" />
-                  <span className="sprocket" />
-                  <span className="scene-label">Scene 003 —&nbsp;</span>
-                  <span className="scene-label text-fog/55">Pilot Series</span>
-                </div>
-                <div className="h-px w-12 bg-film/50 mb-5" />
-                <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-5">
-                  Drop Dead
-                </h2>
-                <p className="text-base text-silver/70 leading-relaxed sm:text-lg">
-                  A dark comedy pilot Emily produced — from the trailer through the full pilot episode.
-                </p>
+            {/* Left: heading — sticky so it pins while the cards scroll past */}
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <Reveal>
+                <div>
+                  <div className="flex items-center gap-3 mb-4">
+                    <span className="sprocket" />
+                    <span className="sprocket" />
+                    <span className="scene-label">Scene 003 —&nbsp;</span>
+                    <span className="scene-label text-fog/55">Pilot Series</span>
+                  </div>
+                  <div className="h-px w-12 bg-film/50 mb-5" />
+                  <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-5">
+                    Drop Dead
+                  </h2>
+                  <p className="text-base text-silver/70 leading-relaxed sm:text-lg">
+                    A dark comedy pilot Emily produced — from the trailer through the full pilot episode.
+                  </p>
 
-                {/* Series data */}
-                <div className="mt-8 space-y-3 border-t border-film/10 pt-6">
-                  {[
-                    { label: "Format", value: "Drama / Dark Comedy" },
-                    { label: "Phase", value: "Development + Production" },
-                    { label: "Role", value: "Producer" },
-                  ].map((row) => (
-                    <div key={row.label} className="flex items-baseline gap-3">
-                      <span className="film-meta text-fog/45 flex-shrink-0">{row.label}</span>
-                      <div className="flex-1 h-px border-b border-dotted border-film/12" style={{ marginBottom: "0.15em" }} />
-                      <span className="font-mono text-[0.62rem] tracking-[0.1em] text-silver/60 flex-shrink-0">
-                        {row.value}
-                      </span>
-                    </div>
-                  ))}
+                  {/* Series data */}
+                  <div className="mt-8 space-y-3 border-t border-film/10 pt-6">
+                    {[
+                      { label: "Format", value: "Drama / Dark Comedy" },
+                      { label: "Phase", value: "Development + Production" },
+                      { label: "Role", value: "Producer" },
+                    ].map((row) => (
+                      <div key={row.label} className="flex items-baseline gap-3">
+                        <span className="film-meta text-fog/45 flex-shrink-0">{row.label}</span>
+                        <div className="flex-1 h-px border-b border-dotted border-film/12" style={{ marginBottom: "0.15em" }} />
+                        <span className="font-mono text-[0.62rem] tracking-[0.1em] text-silver/60 flex-shrink-0">
+                          {row.value}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            </Reveal>
+              </Reveal>
+            </div>
 
             {/* Right: cards */}
             <div className="space-y-5">
@@ -494,11 +496,11 @@ export default function Home() {
               </div>
               <div className="h-px w-12 bg-film/50 mb-5" />
               <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-5">
-                Edits, events, and everything in between.
+                Edits, events, and digital storytelling
               </h2>
-              <p className="text-base text-silver/70 leading-relaxed max-w-2xl sm:text-lg">
+{/*               <p className="text-base text-silver/70 leading-relaxed max-w-2xl sm:text-lg">
                 Live shows, weddings, recruitment reels, and event recaps — shot, cut, and delivered.
-              </p>
+              </p> */}
             </div>
           </Reveal>
 
