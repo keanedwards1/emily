@@ -310,7 +310,7 @@ export default function Home() {
                   Drop Dead
                 </h2>
                 <p className="text-base text-silver/70 leading-relaxed sm:text-lg">
-                  A dark dramedy pilot Emily produced — from the trailer through the full pilot episode.
+                  A dark comedy pilot Emily produced — from the trailer through the full pilot episode.
                 </p>
 
                 {/* Series data */}
@@ -443,13 +443,13 @@ export default function Home() {
 
             <Reveal delay={160}>
               <div className="film-card p-5 sm:p-6 space-y-4">
-                <p className="text-sm leading-relaxed text-silver/55">
+                <p className="text-base leading-relaxed text-silver/75 sm:text-lg">
                   These images capture the creative journey of bringing Between the Lines to
                   life. As the director, I worked closely with my crew and cast to craft each
                   scene, from reviewing shots on set to guiding pivotal moments with our
                   talented actors.
                 </p>
-                <p className="text-sm leading-relaxed text-silver/55">
+                <p className="text-base leading-relaxed text-silver/75 sm:text-lg">
                   As the creator, writer, and director of Between the Lines, I oversaw the
                   project from concept to completion, collaborating with a dedicated crew to
                   bring the story to life. We successfully raised funds to cover permits,
