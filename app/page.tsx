@@ -494,8 +494,11 @@ export default function Home() {
               </div>
               <div className="h-px w-12 bg-film/50 mb-5" />
               <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-5">
-                Broadcast-ready edits,<br />events, and social storytelling.
+                Edits, events, and everything in between.
               </h2>
+              <p className="text-base text-silver/70 leading-relaxed max-w-2xl sm:text-lg">
+                Live shows, weddings, recruitment reels, and event recaps — shot, cut, and delivered.
+              </p>
             </div>
           </Reveal>
 
