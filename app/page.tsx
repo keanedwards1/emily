@@ -234,8 +234,7 @@ export default function Home() {
                 Featured Projects
               </h2>
               <p className="text-base text-silver/70 leading-relaxed max-w-2xl sm:text-lg">
-                A selection of film and documentary work spanning producing,
-                editing, and story research.
+                Film and documentary projects — producing, editing, and research.
               </p>
             </div>
           </Reveal>
