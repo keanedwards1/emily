@@ -36,7 +36,7 @@ export default function WorkPage() {
               </div>
               <div className="h-px w-12 bg-film/50 mb-5" />
               <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-4">
-                Narrative and documentary support<br />built around story integrity.
+                Narrative and documentary work
               </h2>
             </div>
           </Reveal>
@@ -130,7 +130,7 @@ export default function WorkPage() {
                     <div className="flex flex-1 flex-col gap-3 p-5">
                       <p className="scene-label text-fog/55">{item.phase}</p>
                       <h3 className="font-serif text-3xl text-chalk leading-tight">{item.title}</h3>
-                      <p className="text-base leading-relaxed text-silver/75 flex-1">{item.description}</p>
+                      <p className="text-sm leading-relaxed text-silver/55 flex-1">{item.description}</p>
                       <a
                         href={item.link}
                         target="_blank"

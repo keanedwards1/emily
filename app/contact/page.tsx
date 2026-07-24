@@ -15,7 +15,7 @@ export default function ContactPage() {
       <PageBanner
         eyebrow="Contact"
         title="Get in touch."
-        subtitle="For collaborations, opportunities, or just to say hello — the form routes directly to Emily's inbox. Expect a reply within two business days."
+        subtitle="I'm always happy to talk about film with anyone, it's one of my favorite topics in the world."
         image="https://picsum.photos/seed/contact-banner-emily/2200/1200"
         sceneNumber="001"
       />
@@ -46,7 +46,7 @@ export default function ContactPage() {
                 {[
                   { label: "Inquiries", value: "Use the form →", href: null },
                   { label: "Instagram", value: "@emilymurotake", href: "https://www.instagram.com/emilymurotake/" },
-                  { label: "Location", value: "SF Bay Area / Remote", href: null },
+                  { label: "Location", value: "SF Bay Area", href: null },
                   { label: "Response", value: "1–2 business days", href: null },
                 ].map((row) => (
                   <div key={row.label} className="flex items-baseline gap-3">
@@ -75,9 +75,8 @@ export default function ContactPage() {
 
               {/* Note */}
               <div className="mt-auto border border-film/10 bg-void/50 p-4">
-                <p className="film-meta text-fog/40 mb-2">Open To</p>
                 <p className="text-sm leading-relaxed text-silver/50">
-                  Production roles, creative collaborations, freelance work, and
+                  Production, short films, video editing, and
                   conversations about film, TV, and digital storytelling.
                 </p>
               </div>

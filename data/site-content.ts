@@ -16,7 +16,7 @@ export const featuredFilmContributions = [
   {
     title: "Athena Saves Christmas",
     image: "/images/athena-saves-christmas.jpg",
-    role: "Production Support",
+    role: "Producer",
     description:
       "Worked on set for Athena Saves Christmas, assisting the director and supporting in-person casting to ensure smooth production and talent coordination.",
     impact:
@@ -25,7 +25,7 @@ export const featuredFilmContributions = [
   {
     title: "Love Me Dead",
     image: "/images/love-me-dead.jpg",
-    role: "Editorial Collaboration",
+    role: "Editor",
     description:
       "Collaborated on Love Me Dead by providing editing notes for the director and editor, offering detailed feedback to refine the final cut.",
     impact:
@@ -34,7 +34,7 @@ export const featuredFilmContributions = [
   {
     title: "Kenosha Burning",
     image: "/images/kenosha-burning.png",
-    role: "Research Contributor",
+    role: "Researcher",
     description:
       "Contributed to the documentary Kenosha Burning by analyzing records and interviews, then conducting in-depth event research to support story development.",
     impact:
@@ -49,7 +49,7 @@ export const pilotSeries = [
     link: "https://youtu.be/mNg9MfCsh_A",
     phase: "Development + Trailer Build",
     description:
-      "Theme: Drama and dark comedy. A young high school student, Tommy, loses a friend to an overdose and struggles to find meaning in life. He encounters Death and forms a unique bond, ultimately restoring hope for the future.",
+      "A young high school student, Tommy, loses a friend to an overdose and struggles to find meaning in life. He encounters Death and forms a unique bond, ultimately restoring hope for the future.",
   },
   {
     title: "Drop Dead Pilot",
@@ -57,7 +57,7 @@ export const pilotSeries = [
     link: "https://youtu.be/HsNIFHfJFD4",
     phase: "Pilot Episode Production",
     description:
-      "Served as the producer for the pilot episode of Drop Dead, overseeing cast and crew coordination, production schedules, and creative execution from prep through delivery.",
+      "Served as the producer for the pilot episode of Drop Dead, overseeing all aspects of production, including coordinating the cast and crew, managing schedules, and ensuring the creative vision was executed successfully.",
   },
 ];
 
