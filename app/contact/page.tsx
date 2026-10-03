@@ -15,7 +15,7 @@ export default function ContactPage() {
       <PageBanner
         eyebrow="Contact"
         title="Get in touch."
-        subtitle="I'm always happy to talk about film with anyone, it's one of my favorite topics in the world."
+        subtitle="Passionate about all things cinema. Reach out to discuss upcoming projects, creative ideas, or film in general."
         image="https://picsum.photos/seed/contact-banner-emily/2200/1200"
         sceneNumber="001"
       />
@@ -24,7 +24,7 @@ export default function ContactPage() {
         <div className="mx-auto grid w-full max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12 lg:px-8">
 
           {/* Left: Direct contact */}
-          <Reveal>
+          <Reveal className="order-2 lg:order-1">
             <div className="film-card film-corners relative flex flex-col gap-6 p-6 sm:p-8 h-full">
               <div className="h-px bg-gradient-to-r from-transparent via-film/55 to-transparent absolute top-0 left-0 right-0" />
 
@@ -76,15 +76,14 @@ export default function ContactPage() {
               {/* Note */}
               <div className="mt-auto border border-film/10 bg-void/50 p-4">
                 <p className="text-sm leading-relaxed text-silver/50">
-                  Production, short films, video editing, and
-                  conversations about film, TV, and digital storytelling.
+                  Interested in collaborating on film, TV, or digital media? Whether you need a director, producer, actor, writer or editor—or just want to pitch an idea—let&apos;s chat.
                 </p>
               </div>
             </div>
           </Reveal>
 
           {/* Right: form */}
-          <Reveal delay={130}>
+          <Reveal delay={130} className="order-1 lg:order-2">
             <IntakeForm />
           </Reveal>
         </div>

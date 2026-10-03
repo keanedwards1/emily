@@ -14,11 +14,11 @@ export const cinematicStats = [
 
 export const featuredFilmContributions = [
   {
-    title: "Athena Saves Christmas",
-    image: "/images/athena-saves-christmas.jpg",
+    title: "Dog Patrol",
+    image: "/images/posters/dog-patrol.jpg",
     role: "Producer",
     description:
-      "Worked on set for Athena Saves Christmas, assisting the director and supporting in-person casting to ensure smooth production and talent coordination.",
+      "Worked on set for Dog Patrol, assisting the director and supporting in-person casting to ensure smooth production and talent coordination.",
     impact:
       "Strengthened day-of execution by bridging direction, scheduling, and talent logistics.",
   },
@@ -105,71 +105,42 @@ export type BioSegment = { text: string; bold?: boolean; italic?: boolean };
 
 export const bioParagraphs: BioSegment[][] = [
   [
-    { text: "I'm a dedicated television production graduate with a " },
     {
-      text: "BA in Television Production and a Minor in Business Management",
-      bold: true,
-    },
-    {
-      text: " from California State University, Northridge. I bring creativity and technical expertise to every project, with experience in film production, social media management, and storytelling.",
-    },
-  ],
-  [
-    { text: "As Communications Vice President of " },
-    { text: "Alpha Xi Delta", bold: true },
-    {
-      text: ", I managed social platforms, led a team, and earned awards for social media engagement and public relations.",
-    },
-  ],
-  [
-    { text: "I've contributed to projects such as " },
-    { text: "Between the Lines", bold: true, italic: true },
-    {
-      text: ", a short film where I served as Creator, Writer, Director, and Production Assistant. For ",
-    },
-    { text: "Drop Dead", bold: true, italic: true },
-    {
-      text: ", I managed all stages of production while running its social media channels to boost visibility and engage audiences.",
+      text: "I am a Television Production graduate from California State University, Northridge (BA in Television Production, Minor in Business Management), where I also served as Communications Vice President for Alpha Xi Delta—leading PR strategy and brand presence. My passion for visual storytelling began in high school within a Digital Media Communications program, where I first learned to write, film, edit, and collaborate on short film projects.",
     },
   ],
   [
     {
-      text: "In addition, I've gained valuable experience through roles such as Station Associate at the ",
+      text: "Over the years, I’ve built a versatile background spanning physical production, post-production, performance, and digital media. My creative credits include writing, directing, and producing short films like Between the Lines and Drop Dead, alongside formal scene study and technique training at the Beverly Hills Playhouse. My experience also includes operational roles with the Mill Valley Film Festival and the Community Media Center of Marin, early internships at Webber Studios and Lunar Door, and freelance production work with companies like Crazy Legs Productions and FloSports.",
     },
-    { text: "Community Media Center of Marin", bold: true },
-    { text: " and Box Office Representative for the " },
-    { text: "Mill Valley Film Festival.", bold: true },
   ],
   [
-    { text: "Earlier in my career, internships at " },
-    { text: "Webber Studios", bold: true },
-    { text: " and " },
-    { text: "Lunar Door", bold: true },
     {
-      text: " cultivated my skills in client relations, script development, editing, and technical operations.",
+      text: "Currently, I work in Production at Industrial Light & Magic (ILM), helping bring world-class television series, feature films, and immersive experiences to life. Whether guiding a vision behind the camera as a director and producer, or bringing characters to life on screen as an actor, I am driven by projects that combine bold creative storytelling with meaningful collaboration.",
     },
   ],
 ];
 
 // Concrete roles Emily leads/owns — distinct from the broader Skills list.
 export const capabilities = {
-  leads: ["Crew Direction", "Writing", "Acting", "Casting", "Dailies"],
-  note: "Plus freelance, hands-on production support across a range of projects.",
+  leads: ["Writing", "Acting", "Crew Direction", "Casting", "Dailies Management"],
+  note: "Available for freelance and hands-on production support across film, TV, and digital media.",
 };
 
 export const skills = [
-  "Film and Television Production",
-  "Social Media Marketing and Branding",
-  "Script Coverage and Story Development",
-  "Editing and Cinematography",
-  "Project and Team Management",
+  "Film & Television Production",
+  "Script Coverage & Story Development",
+  "Project & Team Management",
+  "Video Editing (Avid Media Composer) & Cinematography",
+  "Dailies Management & ShotGrid Workflows",
+  "Social Media Marketing & Branding",
 ];
 
 export const currentFocus =
-  "I'm focused on advancing my career in television, film, digital storytelling, and social media marketing. Where I can combine my creative and strategic abilities to connect with audiences and bring compelling stories to life.";
+  "Story Development • Production Management • On-Camera Performance • Creative Direction";
 
 export const futureGoals =
-  "I aspire to lead impactful media projects that combine creative storytelling with strategic outreach, fostering collaboration and inspiring audiences.";
+  "I aim to direct and produce impactful media projects that blend compelling, character-driven storytelling with strategic outreach—fostering collaborative teams and inspiring audiences.";
 
 export const companiesWorkedWith = [
   {
@@ -180,7 +151,7 @@ export const companiesWorkedWith = [
   {
     name: "Mill Valley Film Festival",
     logo: "/images/companies-worked-with/mill valley film festival.png",
-    role: "Box Office Representative",
+    role: "Box Office Team",
   },
   {
     name: "Community Media Center of Marin",
@@ -229,20 +200,26 @@ export const ilmCredits = [
     role: "Production Assistant",
     studio: "Industrial Light & Magic",
   },
+  {
+    title: "The End of Oak Street",
+    image: "/images/posters/end-of-oak-street.jpg",
+    role: "Production Assistant",
+    studio: "Industrial Light & Magic",
+  },
 ];
 
 export const aboutHighlights = [
   {
     label: "Core Focus",
-    value: "Film, TV, Digital Storytelling & Social Media",
+    value: "Story Development • Production Management • On-Camera Performance • Creative Direction",
   },
   {
     label: "Roles",
-    value: "Creator, Writer, Director & Producer",
+    value: "Director, Actor, Writer, Producer, Caster & Editor",
   },
   {
     label: "Strengths",
-    value: "Story Development, Editing & Team Management",
+    value: "Script Analysis, Scene Work, Production Management, Post-Production & Digital Editing",
   },
 ];
 
@@ -270,12 +247,12 @@ export const timeline = [
     year: "2024",
     title: "Local Media: CMCM, Mill Valley & Crazy Leg",
     detail:
-      "Joined the Community Media Center of Marin (CMCM) as a Station Associate, Editor & Videographer, worked the box office for the Mill Valley Film Festival, and served as a Set Personal Assistant for Crazy Leg Productions.",
+      "Joined the Community Media Center of Marin (CMCM) as a Station Associate, Editor & Videographer, worked on the Box Office Team for the Mill Valley Film Festival, and served as a Set Personal Assistant for Crazy Leg Productions.",
   },
   {
     year: "Now",
     title: "Production Assistant at Industrial Light & Magic",
     detail:
-      "Supporting major studio productions at ILM, including F1, Spider-Man Noir, Jumanji, and Whalefall.",
+      "Supporting major studio productions at ILM, including F1, Spider-Man Noir, Jumanji, Whalefall, and The End of Oak Street.",
   },
 ];
