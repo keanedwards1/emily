@@ -145,7 +145,7 @@ export function Navbar() {
                           workMenuOpen ? "visible opacity-100" : "invisible opacity-0"
                         }`}
                       >
-                        <div className="border border-film/15 bg-void/98 p-2 shadow-2xl shadow-black/40 backdrop-blur-xl">
+                        <div className="border border-film/15 bg-void p-2 shadow-2xl shadow-black/40 backdrop-blur-xl">
                           <Link
                             href="/acting"
                             className={`block px-3 py-3 font-mono text-[0.62rem] tracking-[0.14em] uppercase transition-colors ${
