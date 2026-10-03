@@ -8,11 +8,15 @@ import { navItems } from "@/data/site-content";
 export function Navbar() {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [workMenuOpen, setWorkMenuOpen] = useState(false);
+  const [mobileWorkOpen, setMobileWorkOpen] = useState(false);
   const [scrollPct, setScrollPct] = useState(0);
   const [frame, setFrame] = useState(1);
 
   useEffect(() => {
     setMenuOpen(false);
+    setWorkMenuOpen(false);
+    setMobileWorkOpen(false);
   }, [pathname]);
 
   useEffect(() => {
@@ -60,7 +64,10 @@ export function Navbar() {
           {/* Mobile toggle */}
           <button
             className="inline-flex h-9 w-9 items-center justify-center md:hidden text-silver/70"
-            onClick={() => setMenuOpen((v) => !v)}
+            onClick={() => {
+              setMenuOpen((v) => !v);
+              setMobileWorkOpen(false);
+            }}
             aria-label="Toggle menu"
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
@@ -91,6 +98,76 @@ export function Navbar() {
               .filter((i) => i.href !== "/")
               .map((item) => {
                 const isActive = pathname === item.href;
+                if (item.href === "/work") {
+                  const isWorkActive = pathname === "/work" || pathname === "/acting";
+                  return (
+                    <div
+                      key={item.href}
+                      className="group relative"
+                      onMouseEnter={() => setWorkMenuOpen(true)}
+                      onMouseLeave={() => setWorkMenuOpen(false)}
+                      onFocusCapture={() => setWorkMenuOpen(true)}
+                      onBlur={(event) => {
+                        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+                          setWorkMenuOpen(false);
+                        }
+                      }}
+                    >
+                      <div className="flex items-center">
+                        <Link
+                          href="/work"
+                          aria-current={pathname === "/work" ? "page" : undefined}
+                          className={`px-3 py-1.5 font-mono text-[0.62rem] tracking-[0.16em] uppercase transition-colors duration-200 ${
+                            isWorkActive ? "text-film" : "text-fog hover:text-silver"
+                          }`}
+                        >
+                          Work
+                        </Link>
+                        <button
+                          type="button"
+                          aria-label="Show Work pages"
+                          aria-haspopup="true"
+                          aria-expanded={workMenuOpen}
+                          aria-controls="desktop-work-submenu"
+                          onClick={() => setWorkMenuOpen(true)}
+                          className={`-ml-2 inline-flex h-8 w-7 items-center justify-center text-fog transition-transform hover:text-film ${
+                            workMenuOpen ? "rotate-180" : ""
+                          }`}
+                        >
+                          <svg viewBox="0 0 12 12" aria-hidden="true" className="h-3 w-3 fill-none stroke-current">
+                            <path d="m2 4 4 4 4-4" strokeWidth="1.3" />
+                          </svg>
+                        </button>
+                      </div>
+                      <div
+                        id="desktop-work-submenu"
+                        className={`absolute left-0 top-full z-50 w-64 pt-2 transition-[opacity,visibility] duration-150 ${
+                          workMenuOpen ? "visible opacity-100" : "invisible opacity-0"
+                        }`}
+                      >
+                        <div className="border border-film/15 bg-void/98 p-2 shadow-2xl shadow-black/40 backdrop-blur-xl">
+                          <Link
+                            href="/acting"
+                            className={`block px-3 py-3 font-mono text-[0.62rem] tracking-[0.14em] uppercase transition-colors ${
+                              pathname === "/acting" ? "text-film" : "text-fog/75 hover:bg-film/5 hover:text-film"
+                            }`}
+                          >
+                            Acting
+                          </Link>
+                          <Link
+                            href="/work"
+                            className={`block px-3 py-3 font-mono text-[0.62rem] tracking-[0.1em] uppercase transition-colors ${
+                              pathname === "/work" ? "text-film" : "text-fog/75 hover:bg-film/5 hover:text-film"
+                            }`}
+                          >
+                            Directing, Writing &amp; Producing
+                          </Link>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                }
+
                 return (
                   <Link
                     key={item.href}
@@ -122,14 +199,74 @@ export function Navbar() {
       {/* Mobile menu */}
       <nav
         id="mobile-nav"
-        className={`overflow-hidden bg-void/97 border-b border-film/10 backdrop-blur-xl transition-[max-height] duration-300 md:hidden ${
-          menuOpen ? "max-h-80" : "max-h-0"
+        className={`bg-void/97 border-b border-film/10 backdrop-blur-xl transition-[max-height] duration-300 md:hidden ${
+          menuOpen ? "max-h-[calc(100dvh-3.5rem)] overflow-y-auto" : "max-h-0 overflow-hidden"
         }`}
         aria-label="Mobile navigation"
       >
         <div className="mx-auto flex max-w-7xl flex-col gap-1 px-4 py-4 sm:px-6">
           {navItems.map((item) => {
             const isActive = pathname === item.href;
+            if (item.href === "/work") {
+              const isWorkActive = pathname === "/work" || pathname === "/acting";
+              return (
+                <div key={item.href}>
+                  <div className="flex items-center">
+                    <Link
+                      href="/work"
+                      aria-current={pathname === "/work" ? "page" : undefined}
+                      className={`flex-1 px-3 py-2.5 font-mono text-xs tracking-[0.14em] uppercase transition-colors ${
+                        isWorkActive ? "text-film" : "text-fog/80 hover:text-silver"
+                      }`}
+                    >
+                      Work
+                    </Link>
+                    <button
+                      type="button"
+                      aria-label="Show Work pages"
+                      aria-haspopup="true"
+                      aria-expanded={mobileWorkOpen}
+                      aria-controls="mobile-work-submenu"
+                      onClick={() => setMobileWorkOpen((open) => !open)}
+                      className="inline-flex h-11 w-11 items-center justify-center text-fog/70 transition-colors hover:text-film"
+                    >
+                      <svg
+                        viewBox="0 0 12 12"
+                        aria-hidden="true"
+                        className={`h-3 w-3 fill-none stroke-current transition-transform ${mobileWorkOpen ? "rotate-180" : ""}`}
+                      >
+                        <path d="m2 4 4 4 4-4" strokeWidth="1.3" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div
+                    id="mobile-work-submenu"
+                    aria-hidden={!mobileWorkOpen}
+                    inert={!mobileWorkOpen}
+                    className={`overflow-hidden border-l border-film/20 ml-4 transition-[max-height,opacity] duration-200 ${
+                      mobileWorkOpen ? "max-h-40 opacity-100" : "max-h-0 opacity-0"
+                    }`}
+                  >
+                    <Link
+                      href="/acting"
+                      className={`block px-4 py-2.5 font-mono text-[0.65rem] tracking-[0.12em] uppercase transition-colors ${
+                        pathname === "/acting" ? "text-film" : "text-fog/70 hover:text-film"
+                      }`}
+                    >
+                      Acting
+                    </Link>
+                    <Link
+                      href="/work"
+                      className={`block px-4 py-2.5 font-mono text-[0.65rem] tracking-[0.1em] uppercase transition-colors ${
+                        pathname === "/work" ? "text-film" : "text-fog/70 hover:text-film"
+                      }`}
+                    >
+                      Directing, Writing &amp; Producing
+                    </Link>
+                  </div>
+                </div>
+              );
+            }
             return (
               <Link
                 key={item.href}

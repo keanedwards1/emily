@@ -162,96 +162,6 @@ export default function WorkPage() {
         </div>
       </section>
 
-      {/* ── ACTING ──────────────────────────────────────── */}
-      <section className="py-20 sm:py-24">
-        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
-            <div className="max-w-4xl mb-10">
-              <div className="flex items-center gap-3 mb-4">
-                <span className="sprocket" />
-                <span className="sprocket" />
-                <span className="scene-label">Scene 003 —&nbsp;</span>
-                <span className="scene-label text-fog/55">Acting</span>
-                <div className="h-px w-12 bg-film/12" />
-              </div>
-              <div className="h-px w-12 bg-film/50 mb-5" />
-              <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk">
-                Acting
-              </h2>
-            </div>
-          </Reveal>
-
-          <Reveal delay={80}>
-            <article className="film-card film-corners relative p-6 sm:p-8 mb-8">
-              <div className="h-px bg-gradient-to-r from-transparent via-film/55 to-transparent absolute top-0 left-0 right-0" />
-              <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
-                <div>
-                  <p className="scene-label text-film/80 mb-3">Short Film · 2025</p>
-                  <h3 className="font-serif text-3xl sm:text-4xl text-chalk">Pantoll</h3>
-                  <p className="mt-2 text-sm text-silver/60">Directed by Griffin Barry</p>
-                </div>
-                <div className="flex flex-wrap gap-2">
-                  <span className="border border-film/30 bg-film/5 px-3 py-2 font-mono text-[0.62rem] uppercase tracking-[0.1em] text-chalk/80">Producer</span>
-                  <span className="border border-film/30 bg-film/5 px-3 py-2 font-mono text-[0.62rem] uppercase tracking-[0.1em] text-chalk/80">Lead Actor</span>
-                </div>
-              </div>
-              <div className="mt-6 border-l-2 border-film/45 pl-4">
-                <p className="film-meta text-fog/45 mb-2">Logline</p>
-                <p className="max-w-3xl text-base leading-relaxed text-silver/75">
-                  “A descent down the trail leads to an unexpected coming together and prompts a decision.”
-                </p>
-              </div>
-            </article>
-          </Reveal>
-
-          <div className="grid gap-6 lg:grid-cols-2">
-            <Reveal delay={140}>
-              <article className="film-card film-corners h-full p-6 sm:p-7">
-                <div className="h-px bg-gradient-to-r from-transparent via-film/55 to-transparent mb-5" />
-                <p className="scene-label text-film/80 mb-4">Training</p>
-                <div className="space-y-5">
-                  <div>
-                    <h3 className="font-serif text-xl text-chalk">California State University, Northridge</h3>
-                    <p className="film-meta text-fog/45 mt-1">Acting 101</p>
-                    <p className="text-sm leading-relaxed text-silver/65 mt-2">
-                      Foundational coursework in improvisation, script breakdown, stage terminology, theater history, and collaborative scene study.
-                    </p>
-                  </div>
-                  <div className="border-t border-film/10 pt-5">
-                    <h3 className="font-serif text-xl text-chalk">Beverly Hills Playhouse</h3>
-                    <p className="film-meta text-fog/45 mt-1">2023</p>
-                    <p className="text-sm leading-relaxed text-silver/65 mt-2">
-                      Meisner Technique, character analysis, and partner scene work across contemporary film scripts and classic stage plays, with multiple scene performances.
-                    </p>
-                  </div>
-                </div>
-              </article>
-            </Reveal>
-
-            <Reveal delay={200}>
-              <article className="film-card film-corners h-full p-6 sm:p-7">
-                <div className="h-px bg-gradient-to-r from-transparent via-film/55 to-transparent mb-5" />
-                <p className="scene-label text-film/80 mb-4">Beverly Hills Playhouse · Scene Work</p>
-                <ul className="grid grid-cols-2 gap-3">
-                  {[
-                    "Booksmart",
-                    "Girl, Interrupted",
-                    "500 Days of Summer",
-                    "Proof (Play)",
-                    "Rabbit Hole (Play)",
-                    "Bride Wars",
-                  ].map((scene) => (
-                    <li key={scene} className="border border-film/15 bg-void/40 px-3 py-3 text-sm text-silver/75">
-                      {scene}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            </Reveal>
-          </div>
-        </div>
-      </section>
-
       {/* ── PILOT SERIES ──────────────────────────────────── */}
       <section className="py-20 sm:py-24 border-y border-film/10 bg-mist/40">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -260,7 +170,7 @@ export default function WorkPage() {
               <div className="flex items-center gap-3 mb-4">
                 <span className="sprocket" />
                 <span className="sprocket" />
-                <span className="scene-label">Scene 004 —&nbsp;</span>
+                <span className="scene-label">Scene 003 —&nbsp;</span>
                 <span className="scene-label text-fog/55">Pilot Series</span>
               </div>
               <div className="h-px w-12 bg-film/50 mb-5" />
@@ -331,7 +241,7 @@ export default function WorkPage() {
               <div className="flex items-center gap-3 mb-4">
                 <span className="sprocket" />
                 <span className="sprocket" />
-                <span className="scene-label">Scene 005 —&nbsp;</span>
+                <span className="scene-label">Scene 004 —&nbsp;</span>
                 <span className="scene-label text-fog/55">ILM Credits</span>
                 <div className="h-px w-12 bg-film/12" />
               </div>
@@ -384,7 +294,7 @@ export default function WorkPage() {
               <div className="flex items-center gap-3 mb-4">
                 <span className="sprocket" />
                 <span className="sprocket" />
-                <span className="scene-label">Scene 006 —&nbsp;</span>
+                <span className="scene-label">Scene 005 —&nbsp;</span>
                 <span className="scene-label text-fog/55">Video Archive</span>
                 <div className="h-px w-12 bg-film/12" />
               </div>

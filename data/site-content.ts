@@ -233,15 +233,15 @@ export const timeline = [
   },
   {
     year: "2022",
-    title: "Produced Drop Dead, Internships & Graduation",
+    title: "Produced Drop Dead & Graduated from CSUN",
     detail:
-      "Produced the pilot Drop Dead (financing, fundraising, and overseeing all stages of production), interned in story development at Lunar Door, and graduated from CSUN with a BA in Television Production and a Minor in Business Management.",
+      "Produced the pilot Drop Dead (financing, fundraising, and overseeing all stages of production) and graduated from CSUN with a BA in Television Production and a Minor in Business Management.",
   },
   {
-    year: "2023",
-    title: "Personal Assistant & Film Internship at Webber Studios",
+    year: "2022–2023",
+    title: "Personal Assistant & Film Internships at Webber Studios and Lunar Door",
     detail:
-      "Shadowed directors on set, assisted with casting, and delivered script coverage and editorial input on feature films through early 2023.",
+      "At Webber Studios, shadowed directors on set, assisted with casting, and delivered script coverage and editorial input on feature films through early 2023. At Lunar Door, supported story development with script coverage, pitch materials, actor research, and story and character research.",
   },
   {
     year: "2024",
