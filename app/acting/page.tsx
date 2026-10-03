@@ -25,7 +25,7 @@ export default function ActingPage() {
         eyebrow="Acting"
         title="On-camera performance and scene work."
         subtitle="Screen credits, formal training, and collaborative work across contemporary film and classic stage scenes."
-        image="https://picsum.photos/seed/acting-emily-banner/2000/1200"
+        image="/images/acting-pixabay-theatre.jpg"
         sceneNumber="001"
       />
 
