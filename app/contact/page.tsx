@@ -25,7 +25,7 @@ export default function ContactPage() {
 
           {/* Left: Direct contact */}
           <Reveal className="order-2 lg:order-1">
-            <div className="film-card film-corners relative flex flex-col gap-6 p-6 sm:p-8 h-full">
+            <div className="film-card film-corners contact-form-card relative flex flex-col gap-6 p-6 sm:p-8 h-full">
               <div className="h-px bg-gradient-to-r from-transparent via-film/55 to-transparent absolute top-0 left-0 right-0" />
 
               {/* Header */}
@@ -50,7 +50,7 @@ export default function ContactPage() {
                   { label: "Response", value: "1–2 business days", href: null },
                 ].map((row) => (
                   <div key={row.label} className="flex items-baseline gap-3">
-                    <span className="film-meta text-fog/40 flex-shrink-0">{row.label}</span>
+                    <span className="film-meta text-fog/55 flex-shrink-0">{row.label}</span>
                     <div
                       className="flex-1 mb-[0.18em]"
                       style={{ borderBottom: "1px dotted rgba(196, 145, 42, 0.12)", minWidth: "1rem" }}
@@ -60,12 +60,12 @@ export default function ContactPage() {
                         href={row.href}
                         target={row.href.startsWith("http") ? "_blank" : undefined}
                         rel={row.href.startsWith("http") ? "noreferrer" : undefined}
-                        className="font-mono text-[0.62rem] tracking-[0.1em] text-silver/60 hover:text-film transition-colors flex-shrink-0"
+                        className="font-mono text-[0.62rem] tracking-[0.1em] text-silver/75 hover:text-film transition-colors flex-shrink-0"
                       >
                         {row.value}
                       </a>
                     ) : (
-                      <span className="font-mono text-[0.62rem] tracking-[0.1em] text-silver/55 flex-shrink-0">
+                      <span className="font-mono text-[0.62rem] tracking-[0.1em] text-silver/70 flex-shrink-0">
                         {row.value}
                       </span>
                     )}
@@ -74,8 +74,8 @@ export default function ContactPage() {
               </div>
 
               {/* Note */}
-              <div className="mt-auto border border-film/10 bg-void/50 p-4">
-                <p className="text-sm leading-relaxed text-silver/50">
+              <div className="mt-auto border border-film/20 bg-char/60 p-4">
+                <p className="text-sm leading-relaxed text-silver/65">
                   Interested in collaborating on film, TV, or digital media? Whether you need a director, producer, actor, writer or editor—or just want to pitch an idea—let&apos;s chat.
                 </p>
               </div>

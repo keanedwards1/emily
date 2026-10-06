@@ -75,6 +75,31 @@ h1, h2, h3, h4 {
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.72);
 }
 
+.contact-form-card {
+  border-color: rgba(196, 145, 42, 0.28);
+  background: linear-gradient(145deg, rgba(31, 27, 21, 0.98) 0%, rgba(18, 16, 20, 0.99) 100%);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.62), 0 0 32px rgba(196, 145, 42, 0.06);
+}
+
+.contact-form-card .scene-label {
+  color: rgba(222, 194, 133, 0.8);
+}
+
+.contact-form-card .film-meta {
+  color: rgba(222, 194, 133, 0.58);
+}
+
+.contact-form-input {
+  border: 1px solid rgba(196, 145, 42, 0.28);
+  background: rgba(196, 145, 42, 0.055);
+}
+
+.contact-form-input:focus {
+  border-color: rgba(196, 145, 42, 0.68);
+  background: rgba(196, 145, 42, 0.09);
+  box-shadow: 0 0 0 2px rgba(196, 145, 42, 0.1);
+}
+
 /* Lighter border variant */
 .film-border {
   border: 1px solid rgba(196, 145, 42, 0.1);

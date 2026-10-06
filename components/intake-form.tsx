@@ -11,13 +11,13 @@ const FORMSUBMIT_ENDPOINT = "https://formsubmit.co/emilyemikobusiness@gmail.com"
 
 export function IntakeForm() {
   const inputClass =
-    "w-full bg-void border border-film/15 px-4 py-3 font-mono text-sm text-silver placeholder:text-fog/30 outline-none transition focus:border-film/50 focus:bg-char";
+    "contact-form-input w-full px-4 py-3 font-mono text-sm text-silver placeholder:text-fog/45 outline-none transition";
 
   return (
     <form
       action={FORMSUBMIT_ENDPOINT}
       method="POST"
-      className="film-card film-corners relative p-6 sm:p-8 space-y-5"
+      className="film-card film-corners contact-form-card relative p-6 sm:p-8 space-y-5"
     >
       {/* FormSubmit configuration */}
       <input type="hidden" name="_subject" value="New message from emilymurotake.com" />
@@ -40,7 +40,7 @@ export function IntakeForm() {
 
       <div className="grid gap-5 sm:grid-cols-2">
         <label className="block space-y-2">
-          <span className="scene-label text-fog/60">Name</span>
+          <span className="scene-label text-fog/75">Name</span>
           <input
             required
             name="name"
@@ -49,7 +49,7 @@ export function IntakeForm() {
           />
         </label>
         <label className="block space-y-2">
-          <span className="scene-label text-fog/60">Email</span>
+          <span className="scene-label text-fog/75">Email</span>
           <input
             required
             type="email"
@@ -61,7 +61,7 @@ export function IntakeForm() {
       </div>
 
       <label className="block space-y-2">
-        <span className="scene-label text-fog/60">Subject</span>
+        <span className="scene-label text-fog/75">Subject</span>
         <input
           name="subject"
           className={inputClass}
@@ -70,7 +70,7 @@ export function IntakeForm() {
       </label>
 
       <label className="block space-y-2">
-        <span className="scene-label text-fog/60">Message</span>
+        <span className="scene-label text-fog/75">Message</span>
         <textarea
           required
           name="message"
@@ -83,7 +83,7 @@ export function IntakeForm() {
       <div className="flex flex-wrap items-center gap-4 pt-2">
         <button
           type="submit"
-          className="border border-film/60 bg-film/10 px-8 py-3 font-mono text-[0.65rem] tracking-[0.2em] uppercase text-film hover:bg-film hover:text-void transition-all duration-200"
+          className="border border-film/75 bg-film/20 px-8 py-3 font-mono text-[0.65rem] tracking-[0.2em] uppercase text-film hover:bg-film hover:text-void transition-all duration-200"
         >
           Send Message
         </button>
