@@ -91,14 +91,15 @@ export default function AboutPage() {
           <Reveal delay={160}>
             <div className="relative film-card film-corners p-3 lg:sticky lg:top-24">
               <div className="h-px bg-gradient-to-r from-transparent via-film/55 to-transparent mb-3" />
-              <Image
-                src="/images/emily-headshot.jpg"
-                alt="Emily Murotake portrait"
-                width={1200}
-                height={1500}
-                className="w-full object-cover object-top"
-                style={{ height: "clamp(380px, 55vh, 600px)" }}
-              />
+              <div className="overflow-hidden" style={{ height: "clamp(380px, 55vh, 600px)" }}>
+                <Image
+                  src="/images/emily-headshot.jpg"
+                  alt="Emily Murotake portrait"
+                  width={1200}
+                  height={1500}
+                  className="h-full w-full scale-150 object-cover object-top"
+                />
+              </div>
               <div className="mt-3 flex items-center gap-3">
                 <span className="sprocket" />
                 <span className="film-meta text-fog/35">Emily Murotake — Film &amp; TV Producer</span>

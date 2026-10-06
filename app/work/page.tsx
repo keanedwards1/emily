@@ -31,9 +31,63 @@ export default function WorkPage() {
         eyebrow="Work"
         title="Selected work from Emily"
         subtitle="A portfolio spanning film, production, and digital storytelling."
-        image="https://picsum.photos/seed/work-banner-emily/2200/1200"
+        image="https://cdn.pixabay.com/photo/2023/01/05/13/32/retro-film-7698942_1280.jpg"
+        imagePosition="center 40%"
         sceneNumber="001"
       />
+
+      {/* ── ILM CREDITS ───────────────────────────────────── */}
+      <section className="py-20 sm:py-24">
+        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <div className="max-w-4xl mb-12">
+              <div className="flex items-center gap-3 mb-4">
+                <span className="sprocket" />
+                <span className="sprocket" />
+                <span className="scene-label">Scene 001 —&nbsp;</span>
+                <span className="scene-label text-fog/55">ILM Credits</span>
+                <div className="h-px w-12 bg-film/12" />
+              </div>
+              <div className="h-px w-12 bg-film/50 mb-5" />
+              <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-4">
+                Industrial Light &amp; Magic
+              </h2>
+              <p className="text-base text-silver/55 leading-relaxed sm:text-lg">
+                Production assistant on major studio releases at ILM.
+              </p>
+            </div>
+          </Reveal>
+
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5">
+            {ilmCredits.map((credit, index) => (
+              <Reveal key={credit.title} delay={80 * (index + 1)}>
+                <article className="group film-card film-corners overflow-hidden flex flex-col">
+                  <div className="h-px bg-gradient-to-r from-transparent via-film/65 to-transparent" />
+                  <div className="relative overflow-hidden aspect-[2/3] bg-void/80">
+                    {credit.image ? (
+                      <Image
+                        src={credit.image}
+                        alt={`${credit.title} poster`}
+                        fill
+                        className="card-img-reveal object-cover"
+                      />
+                    ) : (
+                      <div className="flex h-full items-center justify-center bg-gradient-to-br from-mist/40 via-void to-char/80 p-6 text-center">
+                        <span className="font-serif text-3xl leading-tight text-chalk">{credit.title}</span>
+                      </div>
+                    )}
+                  </div>
+                  <div className="p-4 space-y-1">
+                    <p className="scene-label text-fog/55">{credit.role}</p>
+                    <h3 className="font-serif text-xl text-chalk leading-tight">{credit.title}</h3>
+                    <p className="film-meta text-fog/40">{credit.studio}</p>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* ── FILM CONTRIBUTIONS ──────────────────────────── */}
       <section className="py-20 sm:py-24">
@@ -43,7 +97,7 @@ export default function WorkPage() {
               <div className="flex items-center gap-3 mb-4">
                 <span className="sprocket" />
                 <span className="sprocket" />
-                <span className="scene-label">Scene 001 —&nbsp;</span>
+                <span className="scene-label">Scene 002 —&nbsp;</span>
                 <span className="scene-label text-fog/55">Film Contributions</span>
                 <div className="h-px w-12 bg-film/12" />
               </div>
@@ -98,7 +152,7 @@ export default function WorkPage() {
               <div className="flex items-center gap-3 mb-4">
                 <span className="sprocket" />
                 <span className="sprocket" />
-                <span className="scene-label">Scene 002 —&nbsp;</span>
+                <span className="scene-label">Scene 003 —&nbsp;</span>
                 <span className="scene-label text-fog/55">Short Film</span>
                 <div className="h-px w-16 bg-film/12" />
               </div>
@@ -170,7 +224,7 @@ export default function WorkPage() {
               <div className="flex items-center gap-3 mb-4">
                 <span className="sprocket" />
                 <span className="sprocket" />
-                <span className="scene-label">Scene 003 —&nbsp;</span>
+                <span className="scene-label">Scene 004 —&nbsp;</span>
                 <span className="scene-label text-fog/55">Pilot Series</span>
               </div>
               <div className="h-px w-12 bg-film/50 mb-5" />
@@ -229,59 +283,6 @@ export default function WorkPage() {
                 </Reveal>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      {/* ── ILM CREDITS ───────────────────────────────────── */}
-      <section className="py-20 sm:py-24">
-        <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
-            <div className="max-w-4xl mb-12">
-              <div className="flex items-center gap-3 mb-4">
-                <span className="sprocket" />
-                <span className="sprocket" />
-                <span className="scene-label">Scene 004 —&nbsp;</span>
-                <span className="scene-label text-fog/55">ILM Credits</span>
-                <div className="h-px w-12 bg-film/12" />
-              </div>
-              <div className="h-px w-12 bg-film/50 mb-5" />
-              <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95] text-chalk mb-4">
-                Industrial Light &amp; Magic
-              </h2>
-              <p className="text-base text-silver/55 leading-relaxed sm:text-lg">
-                Production assistant on major studio releases at ILM.
-              </p>
-            </div>
-          </Reveal>
-
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5">
-            {ilmCredits.map((credit, index) => (
-              <Reveal key={credit.title} delay={80 * (index + 1)}>
-                <article className="group film-card film-corners overflow-hidden flex flex-col">
-                  <div className="h-px bg-gradient-to-r from-transparent via-film/65 to-transparent" />
-                  <div className="relative overflow-hidden aspect-[2/3] bg-void/80">
-                    {credit.image ? (
-                      <Image
-                        src={credit.image}
-                        alt={`${credit.title} poster`}
-                        fill
-                        className="card-img-reveal object-cover"
-                      />
-                    ) : (
-                      <div className="flex h-full items-center justify-center bg-gradient-to-br from-mist/40 via-void to-char/80 p-6 text-center">
-                        <span className="font-serif text-3xl leading-tight text-chalk">{credit.title}</span>
-                      </div>
-                    )}
-                  </div>
-                  <div className="p-4 space-y-1">
-                    <p className="scene-label text-fog/55">{credit.role}</p>
-                    <h3 className="font-serif text-xl text-chalk leading-tight">{credit.title}</h3>
-                    <p className="film-meta text-fog/40">{credit.studio}</p>
-                  </div>
-                </article>
-              </Reveal>
-            ))}
           </div>
         </div>
       </section>

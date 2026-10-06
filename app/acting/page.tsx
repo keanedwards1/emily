@@ -65,6 +65,16 @@ export default function ActingPage() {
                   </span>
                 </div>
               </div>
+              <div className="relative mt-6 aspect-video overflow-hidden bg-void/80">
+                <iframe
+                  src="https://player.vimeo.com/video/1175998208?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
+                  title="Pantoll"
+                  className="absolute inset-0 h-full w-full"
+                  allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
+              </div>
               <div className="mt-6 border-l-2 border-film/45 pl-4">
                 <p className="film-meta text-fog/45 mb-2">Logline</p>
                 <p className="max-w-3xl text-base leading-relaxed text-silver/75">
@@ -90,18 +100,18 @@ export default function ActingPage() {
                 <div className="h-px bg-gradient-to-r from-transparent via-film/55 to-transparent mb-5" />
                 <p className="scene-label text-film/80 mb-4">Coursework &amp; Technique</p>
                 <div className="space-y-5">
-                  <div>
-                    <h3 className="font-serif text-xl text-chalk">California State University, Northridge</h3>
-                    <p className="film-meta text-fog/45 mt-1">Acting 101</p>
-                    <p className="text-sm leading-relaxed text-silver/65 mt-2">
-                      Foundational coursework covering improvisation, script breakdown, stage terminology, theater history, and collaborative scene study.
-                    </p>
-                  </div>
                   <div className="border-t border-film/10 pt-5">
                     <h3 className="font-serif text-xl text-chalk">Beverly Hills Playhouse</h3>
                     <p className="film-meta text-fog/45 mt-1">2023</p>
                     <p className="text-sm leading-relaxed text-silver/65 mt-2">
                       Core training in the Meisner Technique, character analysis, and partner scene work across contemporary film scripts and classic stage plays. Performed multiple scenes to refine technique and stage presence.
+                    </p>
+                  </div>
+                  <div>
+                    <h3 className="font-serif text-xl text-chalk">California State University, Northridge</h3>
+                    <p className="film-meta text-fog/45 mt-1">Acting 101</p>
+                    <p className="text-sm leading-relaxed text-silver/65 mt-2">
+                      Foundational coursework covering improvisation, script breakdown, stage terminology, theater history, and collaborative scene study.
                     </p>
                   </div>
                 </div>

@@ -6,6 +6,7 @@ type PageBannerProps = {
   subtitle: string;
   image: string;
   sceneNumber?: string;
+  imagePosition?: string;
 };
 
 export function PageBanner({
@@ -14,6 +15,7 @@ export function PageBanner({
   subtitle,
   image,
   sceneNumber = "001",
+  imagePosition = "center",
 }: PageBannerProps) {
   return (
     <section className="relative isolate overflow-hidden pt-14">
@@ -24,6 +26,7 @@ export function PageBanner({
         width={2200}
         height={1200}
         className="absolute inset-0 -z-20 h-full w-full object-cover neo-media-high animate-slowZoom"
+        style={{ objectPosition: imagePosition }}
         priority
       />
 
