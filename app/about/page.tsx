@@ -93,11 +93,11 @@ export default function AboutPage() {
               <div className="h-px bg-gradient-to-r from-transparent via-film/55 to-transparent mb-3" />
               <div className="overflow-hidden" style={{ height: "clamp(380px, 55vh, 600px)" }}>
                 <Image
-                  src="/images/emily-headshot.jpg"
+                  src="/images/emily-headshot.jpeg"
                   alt="Emily Murotake portrait"
                   width={1200}
                   height={1500}
-                  className="h-full w-full scale-150 object-cover object-top"
+                  className="h-full w-full scale-100 object-cover object-top"
                 />
               </div>
               <div className="mt-3 flex items-center gap-3">
