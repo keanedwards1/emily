@@ -91,13 +91,13 @@ export default function AboutPage() {
           <Reveal delay={160}>
             <div className="relative film-card film-corners p-3 lg:sticky lg:top-24">
               <div className="h-px bg-gradient-to-r from-transparent via-film/55 to-transparent mb-3" />
-              <div className="overflow-hidden" style={{ height: "clamp(380px, 55vh, 600px)" }}>
+              <div className="relative aspect-[4/5] w-full overflow-hidden">
                 <Image
                   src="/images/emily-headshot.jpeg"
                   alt="Emily Murotake portrait"
-                  width={1200}
-                  height={1500}
-                  className="h-full w-full scale-100 object-cover object-top"
+                  fill
+                  sizes="(min-width: 1024px) 38vw, 100vw"
+                  className="object-cover object-top"
                 />
               </div>
               <div className="mt-3 flex items-center gap-3">
