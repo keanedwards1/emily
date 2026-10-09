@@ -23,7 +23,7 @@ const monoFont = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://emily-murotake-portfolio.vercel.app"),
+  metadataBase: new URL("https://emilymurotake.com"),
   title: {
     default: "Emily Murotake | Film & TV Portfolio",
     template: "%s | Emily Murotake",
@@ -48,22 +48,31 @@ export const metadata: Metadata = {
     "social media production",
   ],
   openGraph: {
-    title: "Emily Murotake | Producer Portfolio",
+    title: "Emily Murotake | Film & TV Portfolio",
     description:
       "Explore gritty, cinematic project work spanning narrative film, pilot development, and digital media production.",
-    url: "https://emily-murotake-portfolio.vercel.app",
+    url: "https://emilymurotake.com",
     siteName: "Emily Murotake Portfolio",
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Emily Murotake, writer, director, and producer",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Emily Murotake | Producer Portfolio",
+    title: "Emily Murotake | Film & TV Portfolio",
     description:
       "Explore gritty, cinematic project work spanning narrative film, pilot development, and digital media production.",
+    images: ["/og-image.png"],
   },
   alternates: {
-    canonical: "https://emily-murotake-portfolio.vercel.app",
+    canonical: "https://emilymurotake.com",
   },
 };
 

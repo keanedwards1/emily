@@ -24,7 +24,7 @@ const personSchema = {
   jobTitle: "Film and TV Producer",
   description:
     "Film, TV, and digital producer with strengths in production management, editorial collaboration, and story-first execution.",
-  url: "https://emily-murotake-portfolio.vercel.app",
+  url: "https://emilymurotake.com",
 };
 
 const betweenTheLinesStillPaths = [
