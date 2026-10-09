@@ -93,7 +93,7 @@ export default function AboutPage() {
               <div className="h-px bg-gradient-to-r from-transparent via-film/55 to-transparent mb-3" />
               <div className="relative aspect-[4/5] w-full overflow-hidden">
                 <Image
-                  src="/images/emily-headshot.jpeg"
+                  src="/images/emily-headshot-6.jpeg"
                   alt="Emily Murotake portrait"
                   fill
                   sizes="(min-width: 1024px) 38vw, 100vw"
