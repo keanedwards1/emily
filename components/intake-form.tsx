@@ -1,3 +1,5 @@
+import { SITE_URL } from "@/lib/site";
+
 // Standard POST submission so FormSubmit's reCAPTCHA challenge runs.
 // Flow: submit → Google reCAPTCHA page → redirect to /contact/thank-you.
 //
@@ -25,7 +27,7 @@ export function IntakeForm() {
       <input
         type="hidden"
         name="_next"
-        value="https://emily-murotake-portfolio.vercel.app/contact/thank-you"
+        value={`${SITE_URL}/contact/thank-you`}
       />
       {/* Honeypot — bots fill this, humans never see it */}
       <input type="text" name="_honey" className="hidden" tabIndex={-1} autoComplete="off" />

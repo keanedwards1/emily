@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Manrope, Space_Mono } from "next/font/google";
 import { Navbar } from "@/components/navbar";
 import { SiteFooter } from "@/components/site-footer";
+import { SITE_URL, SITE_TITLE, SITE_DESCRIPTION, pageMetadata } from "@/lib/site";
 import "./globals.css";
 
 const headingFont = Cormorant_Garamond({
@@ -23,13 +24,10 @@ const monoFont = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://emilymurotake.com"),
-  title: {
-    default: "Emily Murotake | Film & TV Portfolio",
-    template: "%s | Emily Murotake",
-  },
-  description:
-    "Portfolio of Emily Murotake — writer, director, and film & TV production professional, with credits across narrative film, TV, and digital work.",
+  metadataBase: new URL(SITE_URL),
+  ...pageMetadata(SITE_TITLE, SITE_DESCRIPTION, "/"),
+  title: { default: SITE_TITLE, template: "%s | Emily Murotake" },
+  alternates: undefined,
   icons: {
     icon: [
       { url: "/favicon.ico" },
@@ -39,41 +37,7 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
   manifest: "/site.webmanifest",
-  keywords: [
-    "Emily Murotake",
-    "film portfolio",
-    "tv producer",
-    "video producer",
-    "creative producing",
-    "social media production",
-  ],
-  openGraph: {
-    title: "Emily Murotake | Film & TV Portfolio",
-    description:
-      "Explore gritty, cinematic project work spanning narrative film, pilot development, and digital media production.",
-    url: "https://emilymurotake.com",
-    siteName: "Emily Murotake Portfolio",
-    locale: "en_US",
-    type: "website",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Emily Murotake, writer, director, and producer",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Emily Murotake | Film & TV Portfolio",
-    description:
-      "Explore gritty, cinematic project work spanning narrative film, pilot development, and digital media production.",
-    images: ["/og-image.png"],
-  },
-  alternates: {
-    canonical: "https://emilymurotake.com",
-  },
+
 };
 
 export default function RootLayout({

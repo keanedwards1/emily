@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/site";
 import Image from "next/image";
 import { PageBanner } from "@/components/page-banner";
 import { Reveal } from "@/components/reveal";
@@ -14,11 +14,11 @@ const betweenTheLinesStillPaths = [
   "/images/between-the-lines-behind-the-scenes/between-the-lines-6.png",
 ];
 
-export const metadata: Metadata = {
-  title: "Work",
-  description:
-    "Selected work from Emily Murotake across film contributions, pilot production, and video projects.",
-};
+export const metadata = pageMetadata(
+  "Emily Murotake | Film & TV Credits",
+  "Explore Emily Murotake’s film and TV credits, producing work, pilot projects, and video editing portfolio.",
+  "/work",
+);
 
 export default function WorkPage() {
   const betweenTheLinesEmbed = toYouTubeEmbedUrl(

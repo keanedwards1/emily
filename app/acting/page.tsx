@@ -1,13 +1,13 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/site";
 import Link from "next/link";
 import { PageBanner } from "@/components/page-banner";
 import { Reveal } from "@/components/reveal";
 
-export const metadata: Metadata = {
-  title: "Acting",
-  description:
-    "Emily Murotake's acting credits, screen work, scene study, and performance training.",
-};
+export const metadata = pageMetadata(
+  "Emily Murotake | Acting Portfolio & Training",
+  "Watch Emily Murotake’s screen work and explore her acting credits, scene study, and performance training.",
+  "/acting",
+);
 
 const bhpScenes = [
   "Booksmart",

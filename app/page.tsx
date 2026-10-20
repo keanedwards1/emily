@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata, SITE_TITLE, SITE_DESCRIPTION, SITE_URL } from "@/lib/site";
 import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
@@ -11,20 +11,42 @@ import {
 } from "@/data/site-content";
 import { toYouTubeEmbedUrl } from "@/lib/youtube";
 
-export const metadata: Metadata = {
-  title: "Home",
-  description:
-    "Emily Murotake — Film and TV producer portfolio. Story-first production built for pressure.",
-};
+export const metadata = pageMetadata(
+  SITE_TITLE,
+  SITE_DESCRIPTION,
+  "/",
+);
 
 const personSchema = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Emily Murotake",
-  jobTitle: "Film and TV Producer",
-  description:
-    "Film, TV, and digital producer with strengths in production management, editorial collaboration, and story-first execution.",
-  url: "https://emilymurotake.com",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": `${SITE_URL}/#person`,
+      name: "Emily Murotake",
+      url: SITE_URL,
+      image: `${SITE_URL}/images/emily-headshot-6.jpeg`,
+      jobTitle: ["Director", "Actor", "Writer", "Producer", "Editor"],
+      description: SITE_DESCRIPTION,
+      sameAs: ["https://www.instagram.com/emilymurotake/"],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      name: "Emily Murotake",
+      url: SITE_URL,
+      publisher: { "@id": `${SITE_URL}/#person` },
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${SITE_URL}/#webpage`,
+      url: SITE_URL,
+      name: SITE_TITLE,
+      description: SITE_DESCRIPTION,
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      mainEntity: { "@id": `${SITE_URL}/#person` },
+    },
+  ],
 };
 
 const betweenTheLinesStillPaths = [
@@ -53,11 +75,12 @@ export default function Home() {
           muted
           loop
           playsInline
-          preload="auto"
-          poster="https://picsum.photos/seed/emily-cinematic-hero/1920/1080"
+          preload="metadata"
+          poster="/images/acting-pixabay-theatre.jpg"
         >
           <source
             src="/71122-537102350_tiny.mp4"
+            media="(min-width: 768px) and (prefers-reduced-motion: no-preference)"
             type="video/mp4"
           />
         </video>

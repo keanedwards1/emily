@@ -1,13 +1,13 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/site";
 import { IntakeForm } from "@/components/intake-form";
 import { PageBanner } from "@/components/page-banner";
 import { Reveal } from "@/components/reveal";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description:
-    "Contact Emily Murotake for production support, pilot development, and cinematic video projects.",
-};
+export const metadata = pageMetadata(
+  "Contact Emily Murotake | Film & Creative Projects",
+  "Contact Emily Murotake to discuss film, television, acting, writing, editing, and production collaborations.",
+  "/contact",
+);
 
 export default function ContactPage() {
   return (

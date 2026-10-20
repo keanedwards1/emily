@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/site";
 import Image from "next/image";
 import Link from "next/link";
 import { PageBanner } from "@/components/page-banner";
@@ -14,11 +14,11 @@ import {
   timeline,
 } from "@/data/site-content";
 
-export const metadata: Metadata = {
-  title: "About",
-  description:
-    "About Emily Murotake: producer profile, working philosophy, and career timeline across film, TV, and digital storytelling.",
-};
+export const metadata = pageMetadata(
+  "About Emily Murotake | Biography & Experience",
+  "Meet Emily Murotake, a San Francisco Bay Area director, actor, writer, producer, and editor. Read her biography, career timeline, and film production experience.",
+  "/about",
+);
 
 export default function AboutPage() {
   return (

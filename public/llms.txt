@@ -1,0 +1,17 @@
+# Emily Murotake
+
+> Film and TV producer portfolio for Emily Murotake, with selected work, professional background, acting projects, and contact information.
+
+## Main pages
+
+- [Home](https://www.emilymurotake.com/): Overview and featured projects.
+- [About](https://www.emilymurotake.com/about): Biography, experience, skills, and career timeline.
+- [Work](https://www.emilymurotake.com/work): Film credits, pilot production, and video projects.
+- [Acting](https://www.emilymurotake.com/acting): Acting portfolio and selected credits.
+- [Contact](https://www.emilymurotake.com/contact): Contact information and inquiry form.
+- [Resume](https://www.emilymurotake.com/emily-murotake-resume.pdf): Downloadable resume.
+
+## Discovery
+
+- [Sitemap](https://www.emilymurotake.com/sitemap.xml)
+- [Robots policy](https://www.emilymurotake.com/robots.txt)
