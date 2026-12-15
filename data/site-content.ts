@@ -226,22 +226,10 @@ export const aboutHighlights = [
 // NOTE: years are best-guess placeholders — adjust to Emily's actual dates.
 export const timeline = [
   {
-    year: "2021",
-    title: "Wrote & Directed Between the Lines",
+    year: "Now",
+    title: "Production Assistant at Industrial Light & Magic",
     detail:
-      "Created, wrote, and directed the short film Between the Lines — directing crew and actors across auditions, budgeting, shot lists, storyboards, script breakdown, production design, location scouting, editing, and sound.",
-  },
-  {
-    year: "2022",
-    title: "Produced Drop Dead & Graduated from CSUN",
-    detail:
-      "Produced the pilot Drop Dead (financing, fundraising, and overseeing all stages of production) and graduated from CSUN with a BA in Television Production and a Minor in Business Management.",
-  },
-  {
-    year: "2022–2023",
-    title: "Personal Assistant & Film Internships at Webber Studios and Lunar Door",
-    detail:
-      "At Webber Studios, shadowed directors on set, assisted with casting, and delivered script coverage and editorial input on feature films through early 2023. At Lunar Door, supported story development with script coverage, pitch materials, actor research, and story and character research.",
+      "Supporting major studio productions at ILM, including F1, Spider-Man Noir, Jumanji, Whalefall, and The End of Oak Street.",
   },
   {
     year: "2024",
@@ -250,9 +238,21 @@ export const timeline = [
       "Joined the Community Media Center of Marin (CMCM) as a Station Associate, Editor & Videographer, worked on the Box Office Team for the Mill Valley Film Festival, and served as a Set Personal Assistant for Crazy Leg Productions.",
   },
   {
-    year: "Now",
-    title: "Production Assistant at Industrial Light & Magic",
+    year: "2022–2023",
+    title: "Personal Assistant & Film Internships at Webber Studios and Lunar Door",
     detail:
-      "Supporting major studio productions at ILM, including F1, Spider-Man Noir, Jumanji, Whalefall, and The End of Oak Street.",
+      "At Webber Studios, shadowed directors on set, assisted with casting, and delivered script coverage and editorial input on feature films through early 2023. At Lunar Door, supported story development with script coverage, pitch materials, actor research, and story and character research.",
+  },
+  {
+    year: "2022",
+    title: "Produced Drop Dead & Graduated from CSUN",
+    detail:
+      "Produced the pilot Drop Dead (financing, fundraising, and overseeing all stages of production) and graduated from CSUN with a BA in Television Production and a Minor in Business Management.",
+  },
+  {
+    year: "2021",
+    title: "Wrote & Directed Between the Lines",
+    detail:
+      "Created, wrote, and directed the short film Between the Lines — directing crew and actors across auditions, budgeting, shot lists, storyboards, script breakdown, production design, location scouting, editing, and sound.",
   },
 ];
